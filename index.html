@@ -347,11 +347,26 @@
   .edu-head h2 .serif{text-transform:none;padding-right:.08em}
   .edu-head .note{max-width:340px;color:var(--ink2);font-size:15.5px;line-height:1.7}
   .edu-head .note b{color:var(--ink)}
+  /* --edu-stop = titik berhenti garis pencapaian: tepat di tengah
+     antara pusat titik SMA (kelas XI) dan ujung akhir garis.
+     Nilai awal di bawah hanya cadangan sebelum JS mengukurnya dari
+     posisi titik yang sebenarnya (lihat measureEduStop). */
   .edu-track{list-style:none;display:grid;grid-template-columns:repeat(4,1fr);
-    gap:clamp(24px,3.5vw,48px);position:relative}
+    gap:clamp(24px,3.5vw,48px);position:relative;--edu-stop:89.2%}
   .edu-track::before{content:"";position:absolute;left:0;right:0;top:8px;height:2px;border-radius:2px;
-    background:linear-gradient(90deg,var(--ink) 0,var(--ink) 76%,var(--line) 76.5%,var(--line) 100%);
+    background:linear-gradient(90deg,var(--ink) 0,var(--ink) var(--edu-stop),var(--line) calc(var(--edu-stop) + 1px),var(--line) 100%);
     transform-origin:0 50%;transition:transform 1.3s var(--ease) .15s}
+  /* Arab (RTL) desktop: seluruh linimasa dibalik konsisten mengikuti
+     arah baca — TK mulai dari kanan, garis berjalan ke kiri menuju
+     SMA, titik-titik menempel di sisi kanan kolomnya sejajar awal
+     teks, dan garis pencapaian berhenti di tengah antara titik SMA
+     dan ujung kiri garis. */
+  @media(min-width:901px){
+    [dir="rtl"] .edu-track::before{
+      background:linear-gradient(270deg,var(--ink) 0,var(--ink) var(--edu-stop),var(--line) calc(var(--edu-stop) + 1px),var(--line) 100%);
+      transform-origin:100% 50%}
+    [dir="rtl"] .edu-node{left:auto;right:0}
+  }
   .js .edu-track:not(.in)::before{transform:scaleX(0)}
   .edu-step{position:relative;padding-top:44px}
   .edu-node{position:absolute;left:0;top:1px;width:16px;height:16px;border-radius:50%;
@@ -368,9 +383,9 @@
     font-size:10px;letter-spacing:.13em;text-transform:uppercase;font-weight:500;max-width:100%;line-height:1.6}
   .edu-badge i{width:7px;height:7px;border-radius:50%;background:#16a34a;display:block;animation:pulse 2.2s infinite}
   @media(max-width:900px){
-    .edu-track{grid-template-columns:1fr;gap:0}
+    .edu-track{grid-template-columns:1fr;gap:0;--edu-stop:86%}
     .edu-track::before{left:8px;right:auto;top:6px;bottom:6px;width:2px;height:auto;
-      background:linear-gradient(180deg,var(--ink) 0,var(--ink) 80%,var(--line) 80.5%,var(--line) 100%);
+      background:linear-gradient(180deg,var(--ink) 0,var(--ink) var(--edu-stop),var(--line) calc(var(--edu-stop) + 1px),var(--line) 100%);
       transform-origin:50% 0}
     .js .edu-track:not(.in)::before{transform:scaleY(0)}
     .edu-step{padding:0 0 40px 44px}
@@ -5226,6 +5241,49 @@
     add(document.querySelector(".hero"), "hero", 1, true);
     add(st, "statement", 1, true);
     add(document.querySelector(".edu-track"), "edu", 1, true);
+
+    /* titik berhenti garis pencapaian pendidikan: tepat di tengah
+       antara pusat titik SMA (kelas XI) dan ujung akhir garis, di
+       semua tampilan dan bahasa. Diukur dari geometri layout
+       (offset*, bebas dari transform reveal/hover) karena posisi
+       titik bergantung pada lebar kolom & celah (desktop) atau
+       tinggi teks tiap jenjang (HP, berubah per bahasa).
+       Desktop Arab: garis berjalan kanan->kiri, jadi fraksi gelap
+       diukur dari ujung kanan. */
+    var eduTrack = document.querySelector(".edu-track");
+    function measureEduStop(){
+      if (!eduTrack) return;
+      var step = eduTrack.querySelector(".edu-step.now");
+      var node = step && step.querySelector(".edu-node");
+      if (!node) return;
+      var stop;
+      if (window.innerWidth > 900){
+        var w = eduTrack.offsetWidth;
+        if (!w) return;
+        var cx = step.offsetLeft + node.offsetLeft + node.offsetWidth / 2;
+        var rtl = document.documentElement.dir === "rtl";
+        var midX = rtl ? cx / 2 : (cx + w) / 2;
+        stop = (rtl ? (w - midX) : midX) / w;
+      } else {
+        var h = eduTrack.offsetHeight;
+        if (h <= 12) return;
+        var cy = step.offsetTop + node.offsetTop + node.offsetHeight / 2;
+        var lineTop = 6, lineBottom = h - 6;
+        var midY = (cy + lineBottom) / 2;
+        stop = (midY - lineTop) / (lineBottom - lineTop);
+      }
+      stop = clamp(stop, 0, 1);
+      eduTrack.style.setProperty("--edu-stop", (stop * 100).toFixed(3) + "%");
+    }
+    measureEduStop();
+    onRefresh(measureEduStop);
+    /* ganti bahasa mengubah tinggi teks (HP) dan arah (Arab):
+       ukur ulang walau lebar jendela tidak berubah */
+    document.addEventListener("langchange", function(){
+      requestAnimationFrame(measureEduStop);
+    });
+    if (document.fonts && document.fonts.addEventListener)
+      document.fonts.addEventListener("loadingdone", measureEduStop);
     var juzBar = document.querySelector(".juz-bar");
     var juzSegs = juzBar ? Array.prototype.slice.call(juzBar.querySelectorAll("i:not(.off)")) : [];
     add(juzBar, "juz", 1, true);
