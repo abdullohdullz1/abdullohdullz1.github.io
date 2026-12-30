@@ -1,0 +1,990 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="referrer" content="strict-origin-when-cross-origin" />
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self' 'unsafe-inline'; script-src-attr 'none'; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' data:; connect-src 'none'; media-src 'none'; worker-src 'none'; frame-src 'none'; object-src 'none'; base-uri 'none'; form-action 'none'; manifest-src 'none'; upgrade-insecure-requests" />
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+<meta name="color-scheme" content="light" />
+<meta name="description" content="Abdulloh — Archive of 5,214 certificates, ijazah and learning credentials, with selected certificates and awards from 2019 to 2026." />
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23111111'/%3E%3Ctext x='30' y='44' font-family='Arial' font-size='36' font-weight='bold' fill='white' text-anchor='middle'%3EA%3C/text%3E%3Ccircle cx='47' cy='44' r='5' fill='%23a9f2c7'/%3E%3C/svg%3E" />
+<title>Abdulloh® — Certificate Archive</title>
+<link rel="canonical" href="https://abdullohdullz1.github.io/sertifikat/" />
+<meta name="robots" content="index,follow" />
+<meta name="author" content="Abdulloh" />
+<meta property="og:type" content="website" />
+<meta property="og:title" content="Abdulloh® — Certificate Archive" />
+<meta property="og:description" content="Abdulloh — Archive of 5,214 certificates, ijazah and learning credentials, with selected certificates and awards from 2019 to 2026." />
+<meta property="og:url" content="https://abdullohdullz1.github.io/sertifikat/" />
+<meta property="og:image" content="https://abdullohdullz1.github.io/og-image.jpg" />
+<meta name="twitter:card" content="summary_large_image" />
+
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=Instrument+Serif:ital@0;1&family=IBM+Plex+Mono:wght@400;500&family=Amiri:ital,wght@0,400;0,700;1,400&family=IBM+Plex+Sans+Arabic:wght@400;500;600;700&display=swap" rel="stylesheet" />
+<style>
+:root{
+  --cream:#f6f1e7; --cream2:#efe7d7; --paper:#fffdf7; --ink:#141310; --ink2:#5c574c;
+  --line:#ddd3bf; --blue:#1f3fb0; --blue-soft:#dbe4fb; --mint:#a9f2c7; --mint-deep:#1d7a4a;
+  --gold:#b08d3e; --gold-soft:#f3e9c8; --dark:#0c0d10; --dark2:#14161c;
+  --sans:"Manrope",system-ui,sans-serif; --serif:"Instrument Serif",Georgia,serif;
+  --mono:"IBM Plex Mono",ui-monospace,monospace;
+  --header-h:58px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:calc(var(--header-h) + 10px);overflow-x:clip}
+body{margin:0;background:var(--cream);color:var(--ink);font-family:var(--sans);
+  padding-bottom:max(env(safe-area-inset-bottom,0px),var(--bottom-padding,0px));
+  -webkit-font-smoothing:antialiased;overflow-x:clip}
+html[lang="ar"] body{font-family:"IBM Plex Sans Arabic","Manrope",sans-serif}
+html[lang="ar"] .serif-it{font-family:"Amiri",serif;font-style:normal}
+::selection{background:var(--mint);color:var(--ink)}
+a{color:inherit}
+button{font-family:inherit;cursor:pointer}
+:focus-visible{outline:2px solid var(--blue);outline-offset:2px;border-radius:4px}
+.wrap{max-width:1180px;margin:0 auto;padding:0 22px}
+.mono{font-family:var(--mono)}
+.serif-it{font-family:var(--serif);font-style:italic;font-weight:400}
+.kicker{font-family:var(--mono);font-size:11px;letter-spacing:.22em;text-transform:uppercase}
+html[lang="ar"] .kicker{letter-spacing:.04em;font-family:"IBM Plex Sans Arabic",sans-serif;font-weight:600}
+
+/* ---------- header ---------- */
+header{position:fixed;inset:0 0 auto 0;height:var(--header-h);z-index:60;
+  background:rgba(246,241,231,.86);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);
+  border-bottom:1px solid var(--line)}
+.header-in{max-width:1180px;margin:0 auto;padding:0 22px;height:100%;
+  display:flex;align-items:center;gap:18px}
+.brand{font-weight:800;font-size:19px;letter-spacing:-.02em;text-decoration:none;white-space:nowrap;direction:ltr;padding:11px 0;display:inline-flex;align-items:center;min-height:44px}
+.brand .dot{color:var(--mint-deep)}
+nav.main{display:flex;gap:20px;margin-inline-start:8px}
+nav.main a{text-decoration:none;font-size:13.5px;font-weight:600;color:var(--ink2);padding:12px 2px;min-height:44px;display:inline-flex;align-items:center}
+nav.main a:hover{color:var(--ink)}
+.header-end{margin-inline-start:auto;display:flex;align-items:center;gap:14px}
+.lang{display:flex;align-items:center;gap:2px;font-family:var(--mono);font-size:12.5px}
+.lang button{background:none;border:0;padding:10px 7px;min-height:44px;min-width:38px;color:var(--ink2);font:inherit}
+.lang button[aria-pressed="true"]{color:var(--ink);font-weight:600;text-decoration:underline;text-underline-offset:4px;text-decoration-color:var(--mint-deep);text-decoration-thickness:2px}
+.lang .sep{color:var(--line)}
+.portfolio-link{text-decoration:none;font-size:13.5px;font-weight:700;border:1.5px solid var(--ink);
+  border-radius:999px;padding:9px 16px;min-height:44px;display:inline-flex;align-items:center;gap:6px;white-space:nowrap}
+html[lang="ar"] .portfolio-link .arr{display:inline-block;transform:scaleX(-1)}
+.portfolio-link:hover{background:var(--ink);color:var(--cream)}
+
+/* ---------- hero ---------- */
+.hero{background:radial-gradient(1100px 560px at 50% -10%,#1d2b1f 0%,var(--dark) 55%);color:#f4f1e8;
+  padding:calc(var(--header-h) + 64px) 0 72px;position:relative;overflow:hidden;text-align:center}
+.hero .ghost{position:absolute;inset:auto 0 -4vw 0;font-weight:800;font-size:19vw;line-height:.8;
+  letter-spacing:-.03em;color:transparent;-webkit-text-stroke:1px rgba(244,241,232,.09);
+  pointer-events:none;user-select:none;white-space:nowrap}
+.hero .kicker{color:var(--mint)}
+.hero h1{font-size:clamp(30px,5.4vw,58px);line-height:1.06;letter-spacing:-.025em;font-weight:800;
+  margin:18px auto 6px;max-width:820px}
+.hero h1 .serif-it{color:var(--mint);letter-spacing:0}
+.hero .who{color:#b9b4a4;font-size:15px;margin:14px auto 0;max-width:640px;line-height:1.6}
+.bignum{font-size:clamp(72px,21vw,240px);font-weight:800;letter-spacing:-.045em;line-height:1;
+  margin:34px 0 4px;color:#fff;text-shadow:0 0 42px rgba(169,242,199,.45),0 0 120px rgba(169,242,199,.22);
+  font-variant-numeric:tabular-nums;direction:ltr}
+html[lang="ar"] .bignum{direction:rtl}
+.hero .honest{margin:6px 0 0;font-size:clamp(15px,2.4vw,20px);font-weight:700;color:var(--mint);letter-spacing:.01em}
+.composition{display:flex;flex-wrap:wrap;justify-content:center;gap:0;margin:44px auto 0;max-width:900px;
+  border-top:1px solid rgba(244,241,232,.16)}
+.comp{flex:1 1 180px;padding:20px 14px 4px;border-inline-start:1px solid rgba(244,241,232,.16)}
+.comp:first-child{border-inline-start:0}
+.comp b{display:block;font-size:30px;font-weight:800;letter-spacing:-.02em;font-variant-numeric:tabular-nums}
+.comp span{display:block;margin-top:5px;font-size:12.5px;color:#b9b4a4;line-height:1.45}
+.scroll-hint{margin-top:46px;color:#8f8a7a;font-family:var(--mono);font-size:11px;letter-spacing:.22em;text-transform:uppercase}
+.scroll-hint .arr{display:block;margin-top:8px;font-size:16px;animation:bob 2.2s ease-in-out infinite}
+@keyframes bob{0%,100%{transform:translateY(0)}50%{transform:translateY(6px)}}
+
+/* ---------- marquee ---------- */
+.marquee{border-bottom:1px solid var(--line);overflow:hidden;padding:14px 0;background:var(--cream);direction:ltr}
+.marquee-track{display:flex;gap:0;width:max-content;animation:slide 36s linear infinite;will-change:transform;
+  font-family:var(--mono);font-size:12px;letter-spacing:.18em;text-transform:uppercase;color:var(--ink2);white-space:nowrap}
+.marquee-track>span{padding-right:44px}
+.marquee-track b{color:var(--ink);font-weight:500}
+@keyframes slide{to{transform:translateX(-50%)}}
+
+/* ---------- sections ---------- */
+section{padding:76px 0 10px}
+.sec-head{display:flex;align-items:flex-end;justify-content:space-between;gap:24px;flex-wrap:wrap;margin-bottom:14px}
+.sec-head h2{font-size:clamp(30px,4.6vw,50px);letter-spacing:-.025em;line-height:1.05;margin:10px 0 0;font-weight:800}
+.sec-head h2 .serif-it{color:var(--blue)}
+.sec-sub{color:var(--ink2);font-size:15.5px;line-height:1.65;max-width:620px;margin:0}
+.sec-num{font-family:var(--mono);color:var(--ink2);font-size:12px;letter-spacing:.2em}
+
+/* ---------- platform summary ---------- */
+.plat-list{margin-top:34px;border-top:1px solid var(--line)}
+.plat{display:grid;grid-template-columns:250px minmax(0,1fr) 150px;align-items:center;gap:20px;width:100%;
+  background:none;border:0;border-bottom:1px solid var(--line);padding:17px 6px;text-align:start;color:inherit}
+.plat:hover{background:rgba(255,253,247,.65)}
+.plat-name{font-weight:800;font-size:16.5px;letter-spacing:-.01em;display:flex;align-items:center;gap:10px;min-width:0;overflow-wrap:break-word}
+.pdot{width:9px;height:9px;border-radius:50%;flex:none}
+.plat-note{display:block;font-weight:500;font-size:12.5px;color:var(--ink2);margin-top:3px;line-height:1.45}
+.bar{height:12px;background:var(--cream2);border-radius:99px;overflow:hidden}
+.bar i{display:block;height:100%;width:0;border-radius:99px;transition:width 1.2s cubic-bezier(.22,1,.36,1)}
+.plat-count{text-align:end;font-variant-numeric:tabular-nums}
+.plat-count b{font-size:22px;font-weight:800;letter-spacing:-.02em}
+.plat-count span{display:block;font-size:11.5px;color:var(--ink2);margin-top:2px;line-height:1.4}
+
+/* ---------- search / filter ---------- */
+.filterbar{position:sticky;top:var(--header-h);z-index:40;background:rgba(246,241,231,.94);
+  backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);
+  border-bottom:1px solid var(--line);padding:14px 0 10px;margin-top:26px}
+.searchrow{display:flex;gap:10px;align-items:center}
+.searchbox{flex:1;min-width:0;display:flex;align-items:center;gap:10px;background:var(--paper);
+  border:1.5px solid var(--line);border-radius:999px;padding:0 18px;min-height:50px}
+.searchbox:focus-within{border-color:var(--ink)}
+.searchbox svg{flex:none;color:var(--ink2)}
+.searchbox input{flex:1;border:0;background:none;font:inherit;font-size:16px;color:var(--ink);outline:none;min-width:0;padding:12px 0}
+.filter-toggle{display:none;flex:none;align-items:center;gap:7px;border:1.5px solid var(--ink);
+  background:var(--paper);border-radius:999px;padding:0 16px;min-height:50px;font-size:13.5px;font-weight:800;color:var(--ink)}
+.filter-toggle .chev{transition:transform .25s ease;font-size:11px}
+.filter-toggle[aria-expanded="true"] .chev{transform:rotate(180deg)}
+.filter-toggle .dot-on{display:none;width:8px;height:8px;border-radius:50%;background:var(--mint-deep)}
+.filter-toggle.has-active .dot-on{display:block}
+.countrow{display:flex;align-items:center;justify-content:space-between;gap:14px;margin-top:8px;min-height:18px}
+.result-count{font-family:var(--mono);font-size:12px;color:var(--ink2);white-space:nowrap}
+html[lang="ar"] .result-count{font-family:"IBM Plex Sans Arabic",sans-serif;font-size:12.5px}
+.active-summary{font-size:12.5px;font-weight:700;color:var(--blue);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.chip-panel{background:var(--cream);border-bottom:1px solid var(--line);padding:4px 0 16px}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin-top:12px}
+.chip{border:1.5px solid var(--line);background:var(--paper);border-radius:999px;padding:8px 15px;
+  min-height:42px;font-size:13px;font-weight:700;color:var(--ink2);display:inline-flex;align-items:center;gap:7px}
+.chip .n{font-family:var(--mono);font-size:11px;font-weight:500;opacity:.75}
+.chip[aria-pressed="true"]{background:var(--ink);border-color:var(--ink);color:var(--cream)}
+.chip.field[aria-pressed="true"]{background:var(--blue);border-color:var(--blue);color:#fff}
+.chips-label{font-family:var(--mono);font-size:10.5px;letter-spacing:.2em;text-transform:uppercase;color:var(--ink2);
+  align-self:center;margin-inline-end:2px}
+html[lang="ar"] .chips-label{letter-spacing:.02em;font-family:"IBM Plex Sans Arabic",sans-serif}
+
+/* ---------- catalog ---------- */
+.catalog{margin-top:8px}
+.cat-note{border:1.5px dashed var(--line);border-radius:16px;padding:18px 20px;margin:20px 0 6px;
+  background:rgba(255,253,247,.6);font-size:14.5px;line-height:1.65;color:var(--ink2)}
+.cat-note b{color:var(--ink)}
+.row{display:grid;grid-template-columns:52px minmax(0,1fr) auto;gap:16px;align-items:baseline;
+  padding:14px 6px;border-bottom:1px solid var(--line)}
+.row .idx{font-family:var(--mono);font-size:11.5px;color:var(--ink2);font-variant-numeric:tabular-nums}
+.row .ttl{font-size:15.5px;font-weight:600;line-height:1.45;letter-spacing:-.005em;min-width:0;overflow-wrap:break-word}
+.row .meta{display:flex;align-items:center;gap:8px 12px;flex-wrap:wrap;min-width:0}
+.row .pf{font-size:12px;font-weight:700;color:var(--ink2);display:inline-flex;align-items:center;gap:6px}
+.row .fd{font-family:var(--mono);font-size:10px;letter-spacing:.12em;text-transform:uppercase;
+  border:1px solid var(--line);border-radius:99px;padding:3px 9px;color:var(--ink2)}
+html[lang="ar"] .row .fd{letter-spacing:0;font-family:"IBM Plex Sans Arabic",sans-serif;font-size:11px}
+.empty{padding:56px 0;text-align:center;color:var(--ink2);font-size:15.5px}
+.more-wrap{text-align:center;padding:34px 0 10px}
+.more-btn{background:var(--ink);color:var(--cream);border:0;border-radius:999px;padding:15px 34px;
+  min-height:52px;font-size:15px;font-weight:800}
+.more-btn:hover{background:var(--blue)}
+.more-sub{margin-top:12px;font-family:var(--mono);font-size:11.5px;color:var(--ink2)}
+
+/* ---------- featured + shelf ---------- */
+.featured{margin-top:36px;background:linear-gradient(135deg,#15130c,#241d0e 60%,#15130c);color:#f6efdb;
+  border:1px solid #4a3d1c;border-radius:24px;padding:38px 40px;position:relative;overflow:hidden}
+.featured::after{content:"100/100";position:absolute;inset-inline-end:22px;bottom:2px;font-weight:800;
+  font-size:clamp(46px,8vw,96px);letter-spacing:-.04em;color:transparent;z-index:0;
+  -webkit-text-stroke:1px rgba(217,180,92,.28);direction:ltr;pointer-events:none}
+html[lang="ar"] .featured::after{content:"١٠٠/١٠٠";letter-spacing:0}
+.featured>*{position:relative;z-index:1}
+.featured .kicker{color:#d9b45c}
+.featured h3{font-size:clamp(24px,3.8vw,40px);line-height:1.18;letter-spacing:-.02em;margin:14px 0 10px;max-width:720px;font-weight:800}
+.featured p{color:#cfc5a6;font-size:15px;line-height:1.65;margin:0;max-width:640px}
+.featured .score{display:inline-flex;gap:10px;align-items:center;margin-top:22px;
+  border:1px solid rgba(217,180,92,.5);border-radius:999px;padding:9px 18px;font-weight:800;color:#f0d48a;font-size:14px}
+.shelf-zone{margin-top:44px}
+.shelf{--cert-w:min(300px,76vw);position:relative;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none;-webkit-overflow-scrolling:touch;
+  padding:28px calc((100% - var(--cert-w))/2) 34px;direction:ltr;perspective:1100px;overscroll-behavior-x:contain}
+.shelf::-webkit-scrollbar{display:none}
+.shelf-track{display:flex;gap:22px;width:max-content}
+.cert{scroll-snap-align:center;width:var(--cert-w);flex:none;background:var(--paper);border:1px solid var(--line);
+  border-radius:18px;padding:28px 26px 24px;min-height:340px;display:flex;flex-direction:column;
+  box-shadow:0 18px 38px rgba(60,50,25,.10);backface-visibility:hidden}
+.cert .yr{font-family:var(--mono);font-size:12px;letter-spacing:.2em;color:var(--blue);font-weight:500}
+.cert.gold{border-color:#d9b45c;background:linear-gradient(170deg,#fffdf4,#faf0d2)}
+.cert.gold .yr{color:var(--gold)}
+.cert .seal{width:44px;height:44px;border-radius:50%;border:1.5px solid var(--line);margin:20px 0 16px;
+  display:grid;place-items:center;color:var(--blue);background:var(--blue-soft)}
+.cert.gold .seal{color:var(--gold);background:var(--gold-soft);border-color:#e3cd8f}
+.cert h3{font-size:19px;line-height:1.35;letter-spacing:-.015em;margin:0;font-weight:800}
+.cert .org{margin-top:auto;padding-top:18px;color:var(--ink2);font-size:13.5px;line-height:1.55;
+  border-top:1px solid var(--line)}
+.cert .no{font-family:var(--mono);font-size:11px;color:var(--ink2);margin-top:10px}
+.shelf-ctl{display:flex;align-items:center;justify-content:center;gap:18px;margin-top:6px;direction:ltr}
+.arrow{width:48px;height:48px;border-radius:50%;border:1.5px solid var(--ink);background:none;
+  font-size:19px;display:grid;place-items:center;color:var(--ink)}
+.arrow:hover{background:var(--ink);color:var(--cream)}
+.arrow:disabled{opacity:.3;cursor:default}
+.arrow:disabled:hover{background:none;color:var(--ink)}
+.shelf-pos{font-family:var(--mono);font-size:12.5px;color:var(--ink2);min-width:74px;text-align:center}
+
+/* ---------- awards ---------- */
+.awards{margin-top:30px;border-top:1px solid var(--line)}
+.award{display:grid;grid-template-columns:110px 1fr auto;gap:22px;align-items:baseline;
+  padding:26px 6px;border-bottom:1px solid var(--line)}
+.award .yr{font-family:var(--mono);font-size:13px;color:var(--ink2)}
+.award h3{margin:0;font-size:clamp(20px,3.4vw,32px);letter-spacing:-.02em;line-height:1.2;font-weight:800}
+.award h3 .serif-it{color:var(--gold)}
+.award p{margin:7px 0 0;color:var(--ink2);font-size:14.5px;line-height:1.6}
+.award .rank{font-family:var(--mono);font-size:11px;letter-spacing:.16em;text-transform:uppercase;
+  color:var(--gold);border:1px solid #e3cd8f;background:var(--gold-soft);border-radius:99px;padding:6px 13px;white-space:nowrap}
+html[lang="ar"] .award .rank{letter-spacing:0;font-family:"IBM Plex Sans Arabic",sans-serif}
+.role-line{margin-top:26px;font-size:15.5px;line-height:1.7;color:var(--ink2)}
+.role-line b{color:var(--ink)}
+
+/* ---------- footer ---------- */
+footer{background:var(--dark);color:#f4f1e8;margin-top:72px;padding:76px 0 48px;text-align:center;position:relative;overflow:hidden}
+footer .motto{font-size:clamp(32px,6vw,64px);font-weight:800;letter-spacing:-.025em;line-height:1.08;margin:16px auto 0;max-width:820px}
+footer .motto .serif-it{color:var(--mint)}
+footer .fsub{color:#b9b4a4;font-size:15px;line-height:1.7;max-width:560px;margin:20px auto 0}
+.contact-row{display:flex;justify-content:center;gap:14px;flex-wrap:wrap;margin-top:40px}
+.contact-row a{text-decoration:none;font-weight:800;font-size:16px;border:1.5px solid rgba(244,241,232,.35);
+  border-radius:999px;padding:15px 36px;min-height:54px;display:inline-flex;align-items:center}
+.contact-row a:hover{background:var(--mint);border-color:var(--mint);color:var(--ink)}
+.foot-meta{margin-top:54px;padding-top:26px;border-top:1px solid rgba(244,241,232,.14);
+  display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;font-size:13px;color:#8f8a7a;text-align:start}
+.foot-meta a{color:#d8d3c2;text-decoration:none;font-weight:700;padding:12px 0;min-height:44px;display:inline-flex;align-items:center}
+
+/* reveal */
+/* section headings are always visible: no reveal hiding */
+
+@media (max-width:900px){
+  nav.main{display:none}
+  .plat{grid-template-columns:minmax(0,1fr) auto;gap:8px 16px;padding:16px 2px}
+  .plat .bar{grid-column:1/-1;order:3}
+  .award{grid-template-columns:1fr auto;gap:8px 16px;padding:22px 2px}
+  .award .yr{grid-column:1;align-self:center}
+  .award .rank{grid-column:2;grid-row:1;align-self:center}
+  .award>div{grid-column:1/-1;grid-row:2}
+  .row{grid-template-columns:38px minmax(0,1fr);gap:6px 12px}
+  .row .meta{grid-column:2}
+  section{padding-top:56px}
+  .featured{padding:30px 24px}
+  .comp{flex-basis:42%}
+  .comp:nth-child(3){border-inline-start:0}.comp:nth-child(n+3){border-top:1px solid rgba(244,241,232,.16)}
+  .filter-toggle{display:inline-flex}
+  .chip-panel{display:none}
+  /* Open panel is an overlay anchored directly under the search row (JS sets
+     --panel-top/--panel-max from the row's live position), so its bottom edge
+     is always inside the viewport and its own scroll area can always reach
+     the last filter, wherever the search row sits on screen when opened. */
+  .chip-panel.open{display:block;position:fixed;left:0;right:0;z-index:39;animation:panelIn .28s ease both;
+    top:var(--panel-top,calc(var(--header-h) + 98px));
+    max-height:var(--panel-max,calc(100dvh - var(--header-h) - 98px));
+    overflow-y:auto;overscroll-behavior:contain;-webkit-overflow-scrolling:touch;touch-action:pan-y;
+    padding-bottom:calc(18px + max(env(safe-area-inset-bottom,0px),var(--bottom-padding,0px)));
+    background:rgba(246,241,231,.97);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);
+    box-shadow:0 28px 44px rgba(60,50,25,.16)}
+  .chips-label{flex-basis:100%}
+  .searchbox{min-height:48px;padding:0 14px}
+  .filter-toggle{min-height:48px}
+}
+@media (max-width:600px){
+  .wrap{padding:0 18px}
+  .header-in{gap:8px;padding:0 12px}
+  .header-end{gap:8px}
+  .brand{font-size:15.5px}
+  .lang{font-size:11.5px;gap:0}
+  .lang button{padding:10px 4px;min-width:34px}
+  .portfolio-link{padding:8px 11px;font-size:12px;gap:4px}
+  .hero{padding:calc(var(--header-h) + 42px) 0 54px}
+  .hero h1{font-size:clamp(28px,8.4vw,38px)}
+  .hero .ghost{font-size:25vw;bottom:-3vw}
+  .bignum{margin-top:26px}
+  .composition{margin-top:34px}
+  .comp{padding:16px 10px 2px}
+  .comp b{font-size:26px}
+  .scroll-hint{margin-top:36px}
+  .sec-head h2{font-size:clamp(27px,7.6vw,36px)}
+  .plat-name{font-size:15.5px}
+  .plat-count b{font-size:20px}
+  .cert{min-height:320px;padding:24px 22px 20px}
+  .featured::after{display:none}
+  footer{margin-top:52px;padding:60px 0 42px}
+  .contact-row a{padding:14px 30px}
+}
+@media (max-width:380px){
+  .brand{font-size:15px}
+  .portfolio-link{padding:8px 9px}
+  .filter-toggle{padding:0 13px}
+}
+@media (max-width:360px){
+  .header-in{gap:6px;padding:0 10px}
+  .header-end{gap:6px}
+  .brand{font-size:14px}
+  .lang{font-size:11px}
+  .lang button{padding:10px 3px;min-width:30px}
+  .portfolio-link{padding:7px 9px;font-size:11.5px;gap:3px}
+}
+
+/* gentle entrance + control transitions (layout and content unchanged) */
+@keyframes riseIn{from{opacity:0;transform:translateY(16px)}to{opacity:1;transform:none}}
+.hero .kicker,.hero h1,.hero .who,.hero .bignum,.hero .honest,.hero .composition,.hero .scroll-hint{
+  animation:riseIn .7s cubic-bezier(.22,1,.36,1) both}
+.hero h1{animation-delay:.06s}.hero .who{animation-delay:.12s}
+.hero .bignum{animation-delay:.18s}.hero .honest{animation-delay:.26s}
+.hero .composition{animation-delay:.34s}.hero .scroll-hint{animation-delay:.42s}
+@keyframes panelIn{from{opacity:0;transform:translateY(-8px)}to{opacity:1;transform:none}}
+.chip,.plat,.more-btn,.arrow,.portfolio-link,.contact-row a,.filter-toggle{
+  transition:background-color .2s ease,color .2s ease,border-color .2s ease}
+@media (prefers-reduced-motion:reduce){
+  html{scroll-behavior:auto}
+  *,*::before,*::after{animation-duration:.001s!important;transition-duration:.001s!important}
+  .marquee-track{animation:none;will-change:auto}
+  .scroll-hint .arr{animation:none}
+  .cert{transform:none!important}
+}
+</style>
+</head>
+<body>
+
+<header>
+  <div class="header-in">
+    <a class="brand" href="#top">Abdulloh<span class="dot">®</span></a>
+    <nav class="main" aria-label="Sections">
+      <a href="#summary" data-i18n="nav_summary">Summary</a>
+      <a href="#archive" data-i18n="nav_archive">Archive</a>
+      <a href="#selected" data-i18n="nav_selected">Selected</a>
+      <a href="#awards" data-i18n="nav_awards">Awards</a>
+    </nav>
+    <div class="header-end">
+      <div class="lang" role="group" aria-label="Language">
+        <button type="button" data-lang="id" aria-pressed="false">ID</button><span class="sep">|</span>
+        <button type="button" data-lang="en" aria-pressed="true">EN</button><span class="sep">|</span>
+        <button type="button" data-lang="ar" aria-pressed="false">عربي</button>
+      </div>
+      <a class="portfolio-link" href="https://abdullohdullz1.github.io/" target="_blank" rel="noopener"><span data-i18n="portfolio">Portfolio</span><span class="arr" aria-hidden="true">↗</span></a>
+    </div>
+  </div>
+</header>
+
+<div class="hero" id="top">
+  <div class="ghost" aria-hidden="true">ARCHIVE</div>
+  <div class="wrap">
+    <p class="kicker" data-i18n="hero_kicker">Certificate &amp; Learning Credential Archive</p>
+    <h1 data-i18n-html="hero_title">Every certificate, <span class="serif-it">kept in one archive.</span></h1>
+    <p class="who" data-i18n="hero_who">Abdulloh — Grade XI student at Ma'had Imam Asy-Syafi'i Al-Atsary, Tangerang Selatan.</p>
+    <div class="bignum" id="bignum">5,214</div>
+    <p class="honest" data-i18n="hero_label">certificates, ijazah &amp; learning credentials</p>
+    <div class="composition">
+      <div class="comp"><b data-num="4869">4,869</b><span data-i18n="comp_cert">certificates across eight platforms</span></div>
+      <div class="comp"><b data-num="16">16</b><span data-i18n="comp_ijazah">Sharh Mutun ijazah, all mumtaz</span></div>
+      <div class="comp"><b data-num="287">287</b><span data-i18n="comp_google">Google Skills badges</span></div>
+      <div class="comp"><b data-num="42">42</b><span data-i18n="comp_ibm">IBM SkillsBuild credentials</span></div>
+    </div>
+    <p class="scroll-hint"><span data-i18n="scroll">Scroll to explore</span><span class="arr" aria-hidden="true">↓</span></p>
+  </div>
+</div>
+
+<div class="marquee" aria-hidden="true"><div class="marquee-track" id="marquee"></div></div>
+
+<main>
+  <!-- SUMMARY -->
+  <section id="summary">
+    <div class="wrap">
+      <div class="sec-head rv">
+        <div>
+          <p class="kicker" style="color:var(--blue)" data-i18n="summary_kicker">By platform</p>
+          <h2 data-i18n-html="summary_title">Where the <span class="serif-it">5,214</span> come from</h2>
+        </div>
+        <p class="sec-sub" data-i18n="summary_sub">Each platform below can be opened in the catalogue. Badges and credentials are labelled as what they are, separate from certificates.</p>
+      </div>
+      <div class="plat-list" id="platList"></div>
+    </div>
+  </section>
+
+  <!-- ARCHIVE -->
+  <section id="archive">
+    <div class="wrap">
+      <div class="sec-head rv">
+        <div>
+          <p class="kicker" style="color:var(--blue)" data-i18n="archive_kicker">The catalogue</p>
+          <h2 data-i18n-html="archive_title">Search the <span class="serif-it">archive</span></h2>
+        </div>
+        <p class="sec-sub" data-i18n="archive_sub">Certificate titles are listed exactly as issued. Search by title, or narrow the catalogue by platform and field.</p>
+      </div>
+    </div>
+    <div class="filterbar">
+      <div class="wrap">
+        <div class="searchrow">
+          <label class="searchbox">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
+            <input id="search" type="search" autocomplete="off" enterkeyhint="search" data-i18n-ph="search_ph" placeholder="Search titles…" aria-label="Search" />
+          </label>
+          <button type="button" class="filter-toggle" id="filterToggle" aria-expanded="false" aria-controls="chipPanel"><span class="dot-on" aria-hidden="true"></span><span data-i18n="filters">Filters</span><span class="chev" aria-hidden="true">▾</span></button>
+        </div>
+        <div class="countrow">
+          <span class="result-count" id="resultCount"></span>
+          <span class="active-summary" id="activeSummary"></span>
+        </div>
+      </div>
+    </div>
+    <div class="chip-panel" id="chipPanel">
+      <div class="wrap">
+        <div class="chips" id="platChips" role="group" aria-label="Platform"></div>
+        <div class="chips" id="fieldChips" role="group" aria-label="Field"></div>
+      </div>
+    </div>
+    <div class="wrap">
+      <div id="catNote"></div>
+      <div class="catalog" id="catalog"></div>
+      <div class="more-wrap" id="moreWrap" hidden>
+        <button type="button" class="more-btn" id="moreBtn"></button>
+        <p class="more-sub" id="moreSub"></p>
+      </div>
+    </div>
+  </section>
+
+  <!-- SELECTED -->
+  <section id="selected">
+    <div class="wrap">
+      <div class="sec-head rv">
+        <div>
+          <p class="kicker" style="color:var(--gold)" data-i18n="selected_kicker">2019 — 2026</p>
+          <h2 data-i18n-html="selected_title">Selected certificates <span class="serif-it">&amp; ijazah</span></h2>
+        </div>
+        <p class="sec-sub" data-i18n="selected_sub">Twelve certificates and ijazah from school and national and international competitions, kept separate from the 5,214 platform credentials above.</p>
+      </div>
+      <article class="featured rv">
+        <p class="kicker" data-i18n="featured_kicker">International achievement</p>
+        <h3 data-i18n="featured_title">Top 20 — Olimpiade Nahwu Shorof 2026 Season 4, International Level</h3>
+        <p data-i18n="featured_sub">Student category, score 100/100 with the predicate Mumtaz. Santri Pedia together with Yayasan Sentral Akademi Utama, 27 December 2026.</p>
+        <span class="score"><span data-num="100">100</span>/<span data-num="100">100</span> · <span data-i18n="featured_score">Mumtaz</span></span>
+      </article>
+    </div>
+    <div class="shelf-zone">
+      <div class="shelf" id="shelf"><div class="shelf-track" id="shelfTrack"></div></div>
+      <div class="shelf-ctl">
+        <button type="button" class="arrow" id="shelfPrev" aria-label="Previous">←</button>
+        <span class="shelf-pos" id="shelfPos"></span>
+        <button type="button" class="arrow" id="shelfNext" aria-label="Next">→</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- AWARDS -->
+  <section id="awards">
+    <div class="wrap">
+      <div class="sec-head rv">
+        <div>
+          <p class="kicker" style="color:var(--gold)" data-i18n="awards_kicker">Honours</p>
+          <h2 data-i18n-html="awards_title">Awards <span class="serif-it">&amp; honours</span></h2>
+        </div>
+        <p class="sec-sub" data-i18n="awards_sub">Competition results from 2025 and 2026, from district level to an international olympiad.</p>
+      </div>
+      <div class="awards" id="awardList"></div>
+      <p class="role-line rv" data-i18n-html="role_line"></p>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <p class="kicker" style="color:var(--mint)" data-i18n="footer_kicker">Abdulloh® — Certificate Archive</p>
+    <p class="motto" data-i18n-html="footer_motto">Keep learning, <span class="serif-it">keep exploring.</span></p>
+    <p class="fsub" data-i18n="footer_sub">This archive grows as new courses, ijazah and competitions are completed. The main portfolio tells the wider story.</p>
+    <div class="contact-row">
+      <a href="mailto:abdullohdullz1@gmail.com">Email</a>
+      <a href="https://www.instagram.com/sr.tatsujin/" target="_blank" rel="noopener">Instagram</a>
+    </div>
+    <div class="foot-meta">
+      <span data-i18n="footer_meta">5,214 certificates, ijazah &amp; learning credentials · Selected certificates 2019–2026</span>
+      <a href="https://abdullohdullz1.github.io/" target="_blank" rel="noopener"><span data-i18n="back_portfolio">Back to the main portfolio</span> ↗</a>
+    </div>
+  </div>
+</footer>
+
+<script>
+"use strict";
+/* ================= data ================= */
+var PLATFORMS=[
+ {id:"microsoft",name:"Microsoft Learn",count:4364,type:"certificates",color:"#1f3fb0",note:"ms_note"},
+ {id:"aws",name:"AWS Skill Builder",count:367,type:"certificates",color:"#e07b24",note:null},
+ {id:"google",name:"Google Skills",count:287,type:"badges",color:"#1d7a4a",note:"google_note"},
+ {id:"cisco",name:"Cisco NetAcad",count:61,type:"certificates",color:"#2a7fbf",note:"cisco_note"},
+ {id:"ibm",name:"IBM SkillsBuild",count:42,type:"credentials",color:"#7040c8",note:null},
+ {id:"hp",name:"HP LIFE",count:38,type:"certificates",color:"#0e7c86",note:"hp_note"},
+ {id:"kaggle",name:"Kaggle",count:17,type:"certificates",color:"#3d8bc2",note:null},
+ {id:"sharh",name:"Sharh Mutun Thalib al-'Ilm",count:32,type:"cert_ijazah",color:"#14524a",note:"sharh_note",display:"16 + 16"},
+ {id:"huggingface",name:"Hugging Face",count:5,type:"certificates",color:"#c98a1b",note:null},
+ {id:"freecodecamp",name:"freeCodeCamp",count:1,type:"certificates",color:"#3b3b4f",note:"fcc_note"}
+];
+var FIELDS=["cloud","ai","data","security","network","programming","islamic","business"];
+/* TITLES: {platformId:[[title,fieldCode],...]} — titles exactly as issued */
+var TITLES={"microsoft":[["Build psychological safety","business"],["Dragon Copilot (physicians) practical application exercises","ai"],["Dragon Copilot AI Ambassador - Ambassador level","ai"],["Use assessment tools to conduct successful family-teacher conferences","business"],["Dyslexia training, in partnership with Made By Dyslexia","business"],["Introduction to student Security operations centers (SOCs)","security"],["AI-powered teaching with Microsoft Education","ai"],["Minecraft Python coding academy","programming"],["OneNote teacher academy","business"],["21st century learning design","business"],["Apply Viva Glint’s modern approach to engagement for better results","business"],["Learn about a Viva Glint 360 Feedback program","business"],["Extend declarative agents for Microsoft 365 Copilot with API plugins using Visual Studio Code","ai"],["Extend Microsoft 365 Copilot with declarative agents using Visual Studio Code","ai"],["Learn how Microsoft safeguards customer data","security"],["Build custom agents for Microsoft Teams","ai"],["Establish the guiding principles and core components of Zero Trust","security"],["Deliver remote desktops and apps with Azure Virtual Desktop","cloud"],["Use the Microsoft service adoption framework to drive adoption in your enterprise","business"],["Microsoft Graph Fundamentals","business"],["Collaborating with Microsoft Teams","cloud"],["Design and set up your Viva Glint program","business"],["Deliver engaging and accessible virtual events with Microsoft Teams and Microsoft 365","cloud"],["Explore Microsoft Graph scenarios for ASP.NET Core development","programming"],["MS-012 Prepare your organization for Microsoft 365 Copilot","ai"],["Publish your app to Microsoft Teams Store","cloud"],["MD-020 Microsoft Surface administration","business"],["Extend Microsoft Viva Connections","business"],["Explore Microsoft Graph scenarios for JavaScript development","programming"],["Understand and share your Viva Glint results","business"],["Govern and protect sensitive information in the age of AI","ai"],["Examine ransomware and extortion-based threats","security"],["Develop apps with the Microsoft Graph Toolkit","business"],["Implement information protection and data loss prevention by using Microsoft Purview","security"],["Microsoft Search fundamentals","business"],["Manage your education devices with Microsoft 365","cloud"],["Manage Microsoft 365 Copilot administration","ai"],["Learn how Microsoft supports data discovery, classification, and protection as part of a cybersecurity solution","security"],["Extend Microsoft SharePoint – Associate","cloud"],["Learn how Microsoft supports using multifactor authentication as part of a cybersecurity solution","security"],["Troubleshoot Microsoft Teams","cloud"],["Prepare for Microsoft 365 Copilot extensibility","ai"],["Build and deploy apps for Microsoft Teams using Teams Toolkit for Visual Studio Code","cloud"],["Manage content search and investigations in Microsoft 365","cloud"],["Prepare security and compliance to support Microsoft 365 Copilot","security"],["Work with real-time features in Dynamics 365 Marketing","business"],["Discover new Outlook for Windows","business"],["Configure and use lean manufacturing in Dynamics 365 Supply Chain Management","business"],["Use warehouse management only mode in Dynamics 365 Supply Chain Management","data"],["Get started with Dynamics 365 Commerce","business"],["Post sales and purchase invoices in Microsoft Dynamics 365 Business Central","business"],["Analyze insights in Dynamics 365 Marketing","data"],["Prepare to teach MS-900 Microsoft 365 Fundamentals","cloud"],["Extend Dynamics 365 Customer Service","business"],["Work with Microsoft Power Platform tenants, environments, subscriptions, and Dynamics 365 apps","business"],["Extend Microsoft Copilot for Microsoft 365 in TypeScript","ai"],["Manage events in Dynamics 365 Marketing","business"],["Create jobs in Microsoft Dynamics 365 Business Central","business"],["Extend Microsoft Copilot for Microsoft 365","ai"],["Validate your skills architecting solutions for customers and products","business"],["Design Dynamics 365 Solutions","business"],["Validate your Business Central Functional Consultant skills","business"],["Set up warehouse management in Microsoft Dynamics 365 Business Central","data"],["Integrate Finance and Operations apps with Microsoft Power Platform","business"],["Manage permissions and administration for Dataverse","data"],["Configure and use process manufacturing in Dynamics 365 Supply Chain Management","business"],["Learn the fundamentals of Dynamics 365 projects","business"],["Implement goal management in Dynamics 365 Sales and Customer Service","business"],["Configure your organization in Finance and Operations apps","business"],["Get started and use functionality in Microsoft Dynamics 365 Human Resources","business"],["Get started with Finance and Operations apps","business"],["Process customer and vendor payments in Microsoft Dynamics 365 Business Central","business"],["Configure and manage fixed assets and Asset leasing in Dynamics 365 Finance","business"],["Architect solutions for Dynamics 365 and Microsoft Power Platform","business"],["Set up engineering change management for Dynamics 365 Supply Chain Management","business"],["Get started with the features in Dynamics 365 Project Operations","business"],["Get started using Dataverse","data"],["Use Dynamics 365 Copilot for Sales","ai"],["Set up Dynamics 365 Marketing and configure advanced settings","business"],["Work with Inventory Visibility in Dynamics 365 Supply Chain Management","business"],["Purchase items and services in Microsoft Dynamics 365 Business Central","business"],["Prepare to teach MB-210 Microsoft Dynamics 365 Sales Functional Consultant","business"],["Configure Dynamics 365 Intelligent Order Management","business"],["Use Success by Design for Dynamics 365 solutions","business"],["Get started with Microsoft Cloud for Retail","cloud"],["Create agents with the GitHub Copilot harness in Microsoft Copilot Studio","ai"],["Use export control in Dynamics 365 Supply Chain Management","business"],["Set up and use the sales accelerator capabilities in Dynamics 365 Sales","business"],["Use multiple currencies in Microsoft Dynamics 365 Business Central","business"],["Work with Expense management in Dynamics 365 Project Operations","business"],["Set up and use service management in Dynamics 365 Supply Chain Management","business"],["Prepare to teach MB-220 Microsoft Dynamics 365 Marketing Functional Consultant","business"],["Prepare to teach MB-230 Microsoft Dynamics 365 Customer Service Functional Consultant","business"],["Work with Power Pages websites","business"],["Work with Dynamics 365 Sales Professional","business"],["Validate your Microsoft Power Platform Solution Architect skills","business"],["Implement Finance and Operations apps","business"],["Work with PowerFx functions","business"],["Use Lifecycle Services to design and plan an implementation of Finance and Operations apps","business"],["Explore healthcare data solutions in Microsoft Fabric","data"],["Get setup quickly with Microsoft Cloud for Healthcare","cloud"],["Improve business performance with AI Builder","ai"],["Attending radiologist workflow foundations","business"],["Get started with Azure Health Data Services","data"],["Get started with Process Advisor","business"],["Solution Architect: Design Microsoft Power Platform solutions","business"],["Implement Dynamics 365 Projects","business"],["Create a canvas app in Power Apps","business"],["Design and build multi- agent solutions in Microsoft Copilot Studio","ai"],["Build custom connectors for Power Automate","business"],["Extend Microsoft Cloud for Sustainability","cloud"],["Think like a Maker series: Plan and deploy your Power App","business"],["Create connected patient experiences with Microsoft Cloud for Healthcare","cloud"],["Administer Power Pages","business"],["mPower Clinical Analytics provider workflow foundations","data"],["Editor workflow foundations","business"],["Integrate Power Automate flows and Dataverse","data"],["Build expertise with Power Automate for desktop","business"],["Get started with Environmental, social, and governance reporting","data"],["Create a model-driven application in Power Apps","business"],["Advanced Model-Driven Apps with Power Apps: Configuration, Customization, and Deployment Techniques","business"],["Demonstrate the capabilities of Microsoft Power Apps","business"],["Automate a business process using Power Automate","business"],["Demonstrate the capabilities of Microsoft Power Automate","business"],["Create bots with Power Virtual Agents","ai"],["Prepare to teach PL-100 Microsoft Power Platform App Maker","business"],["Get started with Text Analytics for health","data"],["APL-7004: Implement AI models with Microsoft Power Platform AI Builder","ai"],["Deploy Dynamics 365 Project Operations","business"],["Use the UI and controls in a canvas app in Power Apps","business"],["Get started using Power Platform with finance and operations apps","business"],["Use Service Management in Microsoft Dynamics 365 Business Central","business"],["Get started with Copilot for Microsoft Power Platform","ai"],["Help agents be more productive in Dynamics 365 Customer Service","ai"],["Extend Power Pages","business"],["Enhance Power Virtual Agent bots","ai"],["Create apps, chatbots, flows, and more with Microsoft Dataverse and Teams","ai"],["Work with Dynamics 365 Contact Center IVR","business"],["Automate processes with Robotic Process Automation and Power Automate Desktop","business"],["Create a machine ordering app with Power Apps - Online Workshop","business"],["Validate your Dynamics 365 customer experience analyst skills","business"],["Use basic formulas to make better Power Apps canvas apps","business"],["Implement advanced logic in Power Automate for desktop","business"],["Build websites with Power Pages - Online Workshop","business"],["Work with Customer Service Insights","data"],["Create surveys with Dynamics 365 Customer Voice","business"],["Robotic Process Automation - Online Workshop","business"],["Calculate and post job WIP in Microsoft Dynamics 365 Business Central","business"],["Integrate SharePoint and Power Automate","cloud"],["Get started with development in Microsoft Dynamics 365 Business Central","programming"],["Set up Microsoft Dynamics 365 Business Central for reporting","data"],["Share and collaborate with Power Automate","business"],["Desktop flows and Robotic Process Automation in Power Automate","business"],["Work with Power Automate Desktop","business"],["Integrate Dynamics 365 Sales with Dynamics 365 Business Central using Dataverse","data"],["Use serial and lot numbers in Microsoft Dynamics 365 Business Central","business"],["Get started with Microsoft Sustainability Manager","business"],["Work with different technologies in Power Automate for desktop","business"],["Develop using X++ for Finance and operations apps","business"],["Create and Manage Automated Processes by using Power Automate","business"],["Implement Microsoft Dynamics 365 Field Service","business"],["Set up and work with Finance insights in Dynamics 365 Finance","data"],["Work with data in a Power Apps canvas app","data"],["Create and manage canvas apps with Power Apps","business"],["Get started with Power Automate for desktop","business"],["Work with Dynamics 365 Sales insights","data"],["Dragon Copilot nurse leaders 101","ai"],["Configure and use cash and bank management, and sales tax in Dynamics 365 Finance","business"],["Process mining for the process owner","business"],["Get started with cost accounting for supply chains in Dynamics 365 Finance","business"],["Configure and manage sales, and customers in Dynamics 365 Supply Chain Management","business"],["Power Platform Solution Management: Sharing, Customization, and Low- Code Development Essentials","programming"],["Transform your business applications with fusion development","programming"],["Manage warehouse processes in Microsoft Dynamics 365 Business Central","data"],["Set up a sustainability solution using Microsoft Sustainability Manager","business"],["Get started with inventory management in Microsoft Dynamics 365 Business Central","business"],["Set up and work with subscription billing in Dynamics 365 Finance","business"],["Create and extend custom copilots in Microsoft Copilot Studio","ai"],["Process mining for the data wrangler","data"],["Dragon Copilot for practice managers","ai"],["Dragon Copilot 101 for nurse champions","ai"],["Return items in Microsoft Dynamics 365 Business Central","business"],["Create components with Power Apps Component Framework","business"],["Build basic code components with the Power Apps Component Framework","programming"],["Get started with Microsoft Cloud for Sustainability","cloud"],["Application lifecycle management for the Power Platform","business"],["Basic application lifecycle management in Microsoft Power Platform","business"],["Create fixed assets in Microsoft Dynamics 365 Business Central","business"],["Extend Power Platform user experience with model-driven apps","business"],["Validate your Dynamics 365 Sales Functional Consultant skills","business"],["Visualize, import, and export Microsoft Dataverse data","data"],["Receive and put-away items in Microsoft Dynamics 365 Business Central","business"],["Use advance techniques in canvas apps to perform custom updates and optimization","business"],["Advanced Canvas App Development in Power Apps: Mastering Formulas and Development Techniques","programming"],["Master advanced formula techniques and custom updates","business"],["Introduction to developing with Microsoft Power Platform","business"],["Power Platform Robotic Process Automation overview","business"],["Manage fixed asset maintenance and insurances in Microsoft Dynamics 365 Business Central","business"],["Get started with Microsoft Agent 365","ai"],["Process financial periodic activities in Microsoft Dynamics 365 Business Central","business"],["Advanced AutoText for providers","business"],["Work with accounts payable in Dynamics 365 Finance","business"],["Demonstrate the capabilities of Microsoft Power Pages","business"],["Describe the business value of Microsoft Power Platform","business"],["Simplify Microsoft Power Platform deployments by using pipelines","business"],["Work with Demand planning in Dynamics 365 Supply Chain Management","business"],["Connect and share cloud flow to desktop flows in Power Automate for desktop","cloud"],["Validate your Power Platform Functional Consultant skills","business"],["Create Power Platform solutions with AI and Copilot","ai"],["Learn the fundamentals of Microsoft Dynamics 365 Sales","business"],["Configure apps in Finance and Operations","business"],["Automate tasks and workflows in Microsoft Copilot Studio","ai"],["Pick and ship items in Microsoft Dynamics 365 Business Central","business"],["Set up a water and waste sustainability solution using Microsoft Sustainability Manager","business"],["Manage authorization, data access, and runtime threats in Power Platform","security"],["Process VAT in Microsoft Dynamics 365 Business Central","business"],["Build and optimize cloud flows in Power Automate","cloud"],["Explore advanced integration and interoperability in Microsoft Cloud for Healthcare","cloud"],["Automate a business process with expressions and Dataverse actions using Power Automate","data"],["Use the Shopify connector in Dynamics 365 Business Central","business"],["Maintain oversight and prevent agent sprawl in Power Platform","ai"],["Standardize deployment and scale business impact in Power Platform","business"],["Get started with Microsoft Cloud for Manufacturing","cloud"],["Prepare to teach PL-200 Microsoft Power Platform Functional Consultant","business"],["Configure Sales and Purchasing","business"],["Dragon Copilot (nurses) learn to train","ai"],["Use Power BI in Microsoft Dynamics 365 Business Central","data"],["Enhance agents with autonomous capabilities","ai"],["Prepare and visualize data with Microsoft Power BI","data"],["Bring AI to your business with AI Builder","ai"],["Get started with custom connectors for Microsoft Power Platform","business"],["Post sales and purchase invoices in Microsoft Dynamics 365 Business Central","business"],["Manage a company with multiple locations in Microsoft Dynamics 365 Business Central","business"],["Use best practices to secure and govern Microsoft Power Platform environments","business"],["Set up and use features with lite deployment in Dynamics 365 Project Operations","business"],["Working with Dynamics 365 Sales","business"],["Use cost accounting in Microsoft Dynamics 365 Business Central","business"],["Customize the command bar in Power Apps","business"],["Dragon Copilot AI Ambassador - Champion level","ai"],["mPower Clinical Analytics administrator workflow foundations","data"],["Work like a pro with data in Business Central","data"],["Use advanced data options and connectors in Power Apps","data"],["Reconcile bank accounts in Microsoft Dynamics 365 Business Central","business"],["Sell items and services in Microsoft Dynamics 365 Business Central","business"],["Assemble items in Microsoft Dynamics 365 Business Central","business"],["View, troubleshoot, and improve app performance for Power Apps canvas apps","network"],["Agent in a day - Online workshop","ai"],["Work with the Microsoft Dynamics 365 Business Central user interface","business"],["Create relationships, business rules, calculations, and rollups in Dataverse","data"],["Design an accident tracking app in Power Apps","business"],["Extending Power Platform Dataverse","data"],["Extend the user experience with client scripting and command bar customization","business"],["Use Artificial Intelligence in Microsoft Dynamics 365 Business Central","ai"],["Get started with Sustainability agent in Copilot Studio","ai"],["Resident radiologist workflow foundations","business"],["Integrate with Dataverse and Azure","data"],["Integrate with Power Platform and Dataverse","data"],["Replenish items in Microsoft Dynamics 365 Business Central","business"],["Create chatbots with Power Virtual Agents - Online Workshop","ai"],["Reclassify fixed assets in Microsoft Dynamics 365 Business Central","business"],["Create financial reports in Microsoft Dynamics 365 Business Central","business"],["Dragon Copilot (physicians) learn to train","ai"],["Extend Dynamics 365 Project Operations","business"],["Set up fixed assets management in Microsoft Dynamics 365 Business Central","business"],["Monitor, evaluate, and operate multi-agent AI solutions in Azure","ai"],["Understand AI spend and measure value in Microsoft 365","ai"],["Set up warehouse tasks in Microsoft Dynamics 365 Business Central","data"],["Set up and use features for resource/non- stocked based scenarios in Dynamics 365 Project Operations","business"],["Introduction to finance in Dynamics 365","business"],["Introduction to supply chain management in Dynamics 365","business"],["Get Started with Power Pages","business"],["Design agent conversations and responses using topics in Microsoft Copilot Studio","ai"],["Integrate agents with enterprise systems in Microsoft Copilot Studio","ai"],["Set up jobs and resources in Microsoft Dynamics 365 Business Central","business"],["Prepare to teach PL-900 Microsoft Power Platform fundamentals in academic programs","business"],["Foster health team collaboration with Microsoft Cloud for Healthcare","cloud"],["Get started with Healthcare data solution in Microsoft Fabric","data"],["Manage advanced fixed assets transactions in Microsoft Dynamics 365 Business Central","business"],["Introduction to navigating the modern Contact Center","business"],["Get started with Emissions Impact Dashboards","data"],["Introduction to sales in Dynamics 365","business"],["Get started with Microsoft Sovereign Cloud","cloud"],["Deploy and govern enterprise agentic AI solutions on Azure","ai"],["Introduction to machine learning operations (MLOps)","ai"],["Administer Internet Information Services","business"],["Build production-grade multi-agent capabilities with Microsoft Foundry","ai"],["Accessibility fundamentals","business"],["AI for people with intellectual and developmental disabilities","ai"],["AI workload governance and DLP","ai"],["AI for Job Coaches in Supported Employment","ai"],["AZ-400: Develop a Site Reliability Engineering (SRE) strategy","cloud"],["Dashboard in a Day - Online workshop","business"],["Automate Azure Load Testing by using GitHub","cloud"],["AZ-400: Develop an instrumentation strategy","business"],["Understand ASP.NET Core fundamentals","programming"],["Administer Active Directory Domain Services","cloud"],["Azure Local Accreditation 2025","cloud"],["AZ-400: Develop a security and compliance plan","security"],["Architect secure infrastructure in Azure","cloud"],["Azure NetApp Files fundamentals","cloud"],["Remote development with Visual Studio Code","programming"],["Azure Cosmos DB API for MongoDB","data"],["Build mobile and desktop apps with .NET MAUI","programming"],["Surface for Business Accreditation 2026-2027","business"],["Build an AI copilot with vCore-based Azure Cosmos DB for MongoDB and Azure OpenAI","ai"],["AI Center of Excellence","ai"],["Access local files asynchronously","business"],["Optimize DevOps with AI agents on Azure","ai"],["Azure Support Engineer for Connectivity Specialty","cloud"],["Access and manage data with the Azure Cosmos DB SQL API SDKs","data"],["HoloLens 2 fundamentals: develop mixed reality applications","business"],["Best practices for Java apps on Azure","cloud"],["AI Success: Build AI agents with Microsoft Copilot","ai"],["Build community-driven software projects on GitHub","programming"],["AZ-400: Manage source control","business"],["Azure Static Web Apps","cloud"],["Build AI Apps with Azure Database for PostgreSQL","ai"],["Secure compute, storage, and databases","data"],["Administer remote computers by using Windows PowerShell","business"],["Build mission-critical workloads on Azure","cloud"],["Architect API integration in Azure","cloud"],["Build web applications with Blazor","programming"],["Implement certifications in academic programs","business"],["Best practices for Azure migration and modernization","cloud"],["Build mixed reality digital twins with Azure Digital Twins and Unity","cloud"],["Copilot+ PC Accreditation 2025","ai"],["Configure secure access to your workloads using Azure virtual networking","cloud"],["Connect to Azure Cosmos DB SQL API with the SDK","data"],["Control Azure spending and manage bills with Azure Cost Management + Billing","cloud"],["Collaborate with others with Markdown and GitHub Pages","programming"],["Configure SIEM security operations using Microsoft Sentinel","security"],["Build .NET applications with C#","programming"],["Protect Azure AI Foundry solutions by using Microsoft Defender for Cloud","security"],["Create and manage background jobs and scheduled jobs in Windows PowerShell","business"],["Develop agents and applications using agentic programming tools","ai"],["AZ-400: Facilitate communication and collaboration","business"],["Create microservices with .NET and ASP.NET Core","programming"],["Architect production- grade multi-agent AI solutions in Azure","ai"],["Create and modify scripts by using Windows PowerShell","business"],["Create Progressive Web Apps (PWAs) with PWABuilder","programming"],["Learning Accelerators for educators","business"],["AI for nonprofits by Microsoft Elevate and NetHope","ai"],["Data integration at scale with Azure Data Factory or Azure Synapse Pipeline","data"],["Master Microsoft Teams for any learning environment","cloud"],["Prepare to teach AI-102 Designing and Implementing a Microsoft Azure AI Solution in the classroom","ai"],["Perform code maintenance tasks using GitHub Copilot Agent","ai"],["Resolve GitHub Secret Scanning alerts using GitHub Copilot Agent","ai"],["Resolve GitHub issues using GitHub Copilot Agent","ai"],["Large-Scale Data Processing with Azure Data Lake Storage Gen2","data"],["Create server-side programming constructs in Azure Cosmos DB SQL API","data"],["Deploy and configure Azure Monitor","cloud"],["Prepare to teach AI-900 Microsoft Azure AI fundamentals in academic programs","ai"],["Plan and implement Azure Cosmos DB SQL API","data"],["Define and implement an indexing strategy for Azure Cosmos DB SQL API","data"],["Azure Database for PostgreSQL Tutorials","data"],["Deploy containers by using Azure Kubernetes Service (AKS)","cloud"],["Perform basic identity and access tasks","security"],["Prepare to teach DP-100 Designing and Implementing a Data Science Solution on Azure","data"],["Deploy and manage Azure Arc-enabled Servers","cloud"],["Prepare to teach MB-910 Microsoft Dynamics 365 Fundamentals (CRM)","business"],["Prepare to teach SC-300 Microsoft Identity and Access Administrator","security"],["Prepare to teach DP-900 Microsoft Azure Data fundamentals in academic programs","data"],["Delegates events exceptions","business"],["Prepare to teach SC-900 Microsoft Security, Compliance, and Identity Fundamentals in academic programs","security"],["Prepare to teach AZ-900 Microsoft Azure fundamentals in academic programs","cloud"],["Deploy Defender for IoT for OT monitoring","security"],["Prepare to teach AZ-104 Microsoft Azure Administrator in the classroom","cloud"],["Prepare to teach SC-400 Microsoft Information Protection Administrator","security"],["Prepare to teach MB- 920: Microsoft Dynamics 365 Fundamentals (ERP)","business"],["Deploy and administer Linux virtual machines on Azure","cloud"],["Prepare to teach AZ-500 Microsoft Azure Security Technologies","security"],["Deploy and manage resources in Azure by using JSON ARM templates","cloud"],["Reduce data exposure risk with Data Security Posture Management in Microsoft Purview","security"],["Deploy SAP on Azure","cloud"],["Secure sensitive data with Microsoft Purview Ninja training scenarios","security"],["Design a dream destination with AI","ai"],["Prepare to teach PL-300: Microsoft Power BI Data Analyst","data"],["Describe the purpose and use of source control","business"],["Implement retention, eDiscovery, and Communication compliance in Microsoft Purview","security"],["Design data models and optimize performance in Azure DocumentDB","data"],["Manage investigations with Microsoft Purview eDiscovery","security"],["Program with Transact- SQL","data"],["Run high-performance computing (HPC) applications on Azure","cloud"],["Describe governmental cloud strategy","cloud"],["Run SAP on the Microsoft Cloud","cloud"],["Design and implement a replication strategy for Azure Cosmos DB SQL API","data"],["Secure and govern Microsoft 365 Copilot interactions with Microsoft Purview","security"],["Quantum computing foundations","business"],["Develop data-driven applications by using Azure SQL Database","data"],["Query management information by using Common Information Model and Windows Management Instrumentation","business"],["Secure AI-ready infrastructure","ai"],["AZ-500: Secure identity and access","security"],["Introduction to Secure Network Infrastructure with Azure network security","security"],["Introduce DevOps Dojo: Create efficiencies that support your business","cloud"],["AZ-500: Secure Azure using Microsoft Defender for Cloud and Microsoft Sentinel","security"],["Secure Azure services and workloads with Microsoft Defender for Cloud regulatory compliance controls","security"],["Defend against cyberthreats with Microsoft Defender XDR","security"],["Secure Windows Server infrastructure","cloud"],["Designing and Implementing Platform Engineering","business"],["Secure Windows Server on-premises and hybrid infrastructures","cloud"],["Stay current with Windows devices and Microsoft 365 Apps","cloud"],["DevOps foundations: The core principles and practices","cloud"],["Build an early-stage startup","business"],["Enhance endpoint security with Microsoft Intune and Microsoft Copilot for Security","security"],["Sell through the commercial marketplace","business"],["Fundamentals of Terraform on Azure","cloud"],["Surface for Business Accreditation 2025","business"],["Ensure business continuity and implement disaster recovery for SAP solutions on Azure​","cloud"],["Use variables, arrays, and hash tables in Windows PowerShell scripts","business"],["Create inclusive work experiences with Surface accessibility solutions","business"],["TensorFlow fundamentals","business"],["Secure AI identity infrastructure with Microsoft Entra","security"],["Execute queries in Azure Cosmos DB SQL API","data"],["Surface Management and Support Portals learning path","business"],["Explore Azure for SAP workloads","cloud"],["Threat Modeling Security Fundamentals","security"],["Expand the capabilities for Java apps on Azure","cloud"],["Work smarter with Copilot in Microsoft Fabric","ai"],["Frontier Firms learning path 2026","business"],["Work with generative artificial intelligence (AI) models in Azure Machine Learning","ai"],["Windows Server deployment, configuration, and administration","cloud"],["Get to know Microsoft Azure cloud platform: An overview for business professionals","cloud"],["Work with PowerShell providers and PowerShell drives in Windows PowerShell","business"],["Work with the Windows PowerShell pipeline","business"],["Explore Microsoft Dev Box and improve developer productivity","programming"],["Write advanced Transact-SQL queries","data"],["Take your first steps with F#","business"],["Deploy cloud-native apps using Azure Container Apps","cloud"],["Fundamentals of Bicep","business"],["Plan and implement a high availability and disaster recovery environment","business"],["Explore the foundations of IaaS for SAP on Azure","cloud"],["Automate tasks in SQL Server","data"],["AZ-700 Designing and Implementing Microsoft Azure Networking Solutions","cloud"],["Build great solutions with the Microsoft Azure Well-Architected Framework","cloud"],["Learn how Microsoft supports secure software development as part of a cybersecurity solution","security"],["Gaming accessibility fundamentals","business"],["AZ-305: Design infrastructure solutions","cloud"],["AZ-305: Design data storage solutions","data"],["SC-200: Perform threat hunting in Microsoft Sentinel","security"],["Explore SQL Server 2025 capabilities","data"],["SC-200: Create detections and perform investigations using Microsoft Sentinel","security"],["Get started with Azure Cosmos DB SQL API","data"],["Explore the foundations of identity and governance for SAP on Azure","security"],["SC-200: Connect logs to Microsoft Sentinel","security"],["SC-200: Create queries for Microsoft Sentinel using Kusto Query Language (KQL)","security"],["SC-200: Mitigate threats using Microsoft Defender for Endpoint","security"],["Get started with Java on Azure","cloud"],["Defend against threats with Microsoft 365","security"],["SC-300: Plan and implement an identity governance strategy","security"],["Configure and govern entitlement with Microsoft Entra ID","business"],["SC-100: Design security solutions for infrastructure","security"],["Prepare to teach DP-203: Microsoft Azure Data Engineering","data"],["Prepare to teach AZ-204 Developing Solution for Microsoft Azure","cloud"],["SC-100: Design security solutions for applications and data","security"],["SC-100: Design security operations, identity, and compliance capabilities","security"],["Deploy, manage, and monitor Windows containers on Azure Kubernetes Service","cloud"],["GitHub Advanced Security","security"],["GitHub fundamentals - Administration basics and product features Part 2 of 2","programming"],["GitHub Advanced Security Part 2 of 2","security"],["Plan an Azure Virtual Desktop implementation","cloud"],["Secure, optimize, and deploy Azure Cosmos DB solutions","data"],["HoloLens Fundamentals","business"],["Design and develop Azure Cosmos DB database solutions","data"],["SC-300: Implement an Authentication and Access Management solution","security"],["Enhance AI solutions with Azure Managed Redis","ai"],["Develop AI solutions with Azure Database for PostgreSQL","ai"],["Govern AI-ready infrastructure","ai"],["Develop AI solutions with Azure Cosmos DB for NoSQL","ai"],["Deploy and monitor applications on Azure Kubernetes Service","cloud"],["Deploy and manage apps on Azure Container Apps","cloud"],["SC-300: Implement Access Management for Apps","business"],["Get started with Python programming: Part 3 - Design quality code with AI","ai"],["Integrate backend services for AI solutions","ai"],["Implement interfaces","business"],["Get started with Fabric IQ","data"],["Introduction to Azure hybrid connectivity services","cloud"],["Implement inheritance and polymorphism","business"],["Implement data science and machine learning for AI in Microsoft Fabric","ai"],["AZ-400: Implement continuous feedback","business"],["Architect migration, business continuity, and disaster recovery in Azure","cloud"],["Implement disaster recovery in Windows Server on-premises and hybrid environments","cloud"],["Windows Server Hyper-V and Virtualization","cloud"],["Windows Server high availability","cloud"],["AZ-400: Design and implement a dependency management strategy","business"],["Implement classes, properties, and methods","business"],["AZ-400: Implement security and validate code bases for compliance","security"],["AZ-400: Manage infrastructure as code using Azure, DSC, and third-party tools","cloud"],["Implement a Data Streaming Solution with Azure Streaming Analytics","data"],["AZ-400: Implement a secure continuous deployment using Azure Pipelines","cloud"],["AZ-400: Design and implement a release strategy","business"],["AZ-400: Implement CI with Azure Pipelines and GitHub Actions","cloud"],["Implement an Azure Virtual Desktop infrastructure","cloud"],["Protect data in AI environments","ai"],["Implement Microsoft Purview Insider Risk Management","security"],["Implement and manage data loss prevention","security"],["Implement container application hosting on Azure","cloud"],["Protect information in a Microsoft 365 Copilot environment using Microsoft Purview","security"],["Prepare AI-ready analytics data in Microsoft Fabric","ai"],["Implement storage for Azure Files and Azure Blob Storage","cloud"],["Design and manage semantic models in Microsoft Fabric","data"],["Design and transform analytics data in Microsoft Fabric","data"],["Implement security through a pipeline using DevOps","security"],["DevOps foundations for the transition to agentic DevOps","ai"],["Windows Server Network Infrastructure","cloud"],["Implement and manage an on-premises and hybrid networking infrastructure","cloud"],["Implement and operate an on-premises and hybrid networking infrastructure","cloud"],["Implement operational databases in Microsoft Fabric","data"],["Get started with Microsoft Fabric","data"],["Implement a secure environment for a database service","data"],["AZ-401: Plan and govern work for agentic DevOps","ai"],["Implement a data modeling and partitioning strategy for Azure Cosmos DB SQL API","data"],["MD-015 Implement Windows 365 Cloud PCs","cloud"],["Implement AI and analytics capabilities in Azure Cosmos DB","ai"],["Implement Windows Server IaaS VM networking","cloud"],["Implement Windows Server high availability","cloud"],["Configure and work with analytics and reporting in Finance and Operations apps","data"],["Migrate data and go live with Finance and Operations apps","data"],["Integrate Azure Cosmos DB SQL API with Azure services","data"],["Work with integration tools in finance and operations apps","business"],["Connect to Finance and Operations apps","business"],["Implement a Windows Server hybrid cloud infrastructure","cloud"],["Improve your reliability with modern operations practices","business"],["Extend Finance and Operations apps","business"],["Build Finance and Operations apps","business"],["Implement Windows Server IaaS VM Security","security"],["Implement Windows Server hybrid cloud management, monitoring, and security","security"],["Introduction to artificial intelligence for trainers","ai"],["Introduction to developing with Finance and Operations apps","business"],["Introduction to budgeting for students","business"],["Introduction to Azure network foundation services","cloud"],["Introduction to Microsoft Azure Management tasks","cloud"],["Run VMware workloads on Azure VMware Solution","cloud"],["Azure Database for MySQL","data"],["Migrate Windows Server workloads to Azure","cloud"],["Manage application data","data"],["Work with customer engagement channels in Dynamics 365 Customer Service","business"],["Connect and engage with customers with Omnichannel for Dynamics 365 Customer Service","business"],["Introduction to inclusive design in practice in partnership with Teach Access","business"],["Configure AI and the service representative experience","ai"],["Route and distribute work in Dynamics 365 Customer Service","business"],["Work with Knowledge Management Solutions in Dynamics 365 Customer Service","business"],["Manage AI-ready infrastructure","ai"],["Work with cases in Dynamics 365 Customer Service","business"],["Work with entitlements and service level agreements in Dynamics 365 Customer Service","business"],["Manage access and security for Azure Virtual Desktop","security"],["Manage fixed assets","business"],["Maintain system administration tasks in Windows PowerShell","business"],["Manage budgeting","business"],["Configure and use budgeting in Dynamics 365 Finance","business"],["Implement and manage accounts payable and expenses","business"],["Managing Azure NetApp Files","cloud"],["Implement accounts receivable, credit, collections, and revenue recognition","business"],["Set up and configure financial management and work with General Ledger","business"],["Configure and use the general ledger in Dynamics 365 Finance","business"],["Manage hybrid infrastructure with Azure Arc","cloud"],["Manage storage and file services","business"],["Configure storage and file services","business"],["Windows Server file servers and storage management","cloud"],["Develop using Power Apps and Power Automate for Dynamics 365 Business Central","business"],["Continuous integration with Azure DevOps for Microsoft Dynamics 365 Business Central","cloud"],["Manage an Azure Cosmos DB SQL API solution using DevOps practices","data"],["Manage cloud resources by using Windows PowerShell","cloud"],["Work with essential development standards for Microsoft Dynamics 365 Business Central","data"],["Manage the lifecycle of your projects on GitHub","programming"],["Tailor roles and design the UI for Microsoft Dynamics 365 Business Central","business"],["Manage Microsoft 365 services by using Windows PowerShell","cloud"],["Interface with Microsoft Dynamics 365 Business Central","business"],["Manage Authentication, Authorization, and RBAC for AI workloads on Azure","security"],["Microsoft Education for K-12 Accreditation 2025","business"],["Learn about the data management foundation in Microsoft Dynamics 365 Business Central","data"],["Learn the application foundation with the AL programming language for Microsoft Dynamics 365 Business Central","programming"],["Manage Windows Servers and workloads in a hybrid environment","cloud"],["Manage Windows Server instances and workloads in a hybrid environment","cloud"],["Build reports for Microsoft Dynamics 365 Business Central","business"],["Discover the foundation of customizing Microsoft Dynamics 365 Business Central","business"],["Microsoft Education Accreditation 2026","business"],["Manage virtualization and containers in a hybrid environment","cloud"],["Deploy and configure Windows Server IaaS Virtual Machine","cloud"],["Deploy and configure Microsoft Dynamics 365 Business Central","business"],["Manage virtual machines","cloud"],["Use application development best practices in Microsoft Dynamics 365 Business Central","programming"],["Get started with Microsoft Dynamics 365 Business Central","business"],["Manage Teams Phone","cloud"],["Manage user environments and apps for Azure Virtual Desktop","cloud"],["Plan and configure Teams Phone","cloud"],["Master planning in Dynamics 365 Supply Chain Management","business"],["Maximize the Cost Efficiency of AI Agents on Azure","ai"],["Configure and work with transportation management in Dynamics 365 Supply Chain Management","business"],["Work with accounts receivable in Dynamics 365 Finance","business"],["Work with Azure Database for PostgreSQL","data"],["Set up and work with landed cost in Dynamics 365 Supply Chain Management","business"],["Work with Asset Management for Dynamics 365 Supply Chain Management","business"],["Configure Asset Management for Dynamics 365 Supply Chain Management","business"],["Migrating Cassandra and MongoDB workloads to Cosmos DB","data"],["Configure and manage procurement and vendors in Dynamics 365 Supply Chain Management","business"],["Migrate Linux and PostgreSQL Workloads to Azure","data"],["Migrate application workloads and data to Azure","data"],["Manage product version information in Dynamics 365 Supply Chain Management","business"],["Use warehouse management in manufacturing in Dynamics 365 Supply Chain Management","data"],["Configure and work with warehouse management in Dynamics 365 Supply Chain Management","data"],["Migrate ASP.NET Apps to Azure","cloud"],["Monitor and maintain Windows Server IaaS Virtual Machine","cloud"],["Migrate SQL workloads to Azure","data"],["Configure and use discrete manufacturing in Dynamics 365 Supply Chain Management","business"],["Mixed Reality design","business"],["Plan and implement data platform resources","data"],["Architect a data platform in Azure","data"],["Migrate servers and workloads in on- premises and hybrid environments","cloud"],["Migrate SAP workloads to Azure","cloud"],["Configure and manage products and inventory in Dynamics 365 Supply Chain Management","business"],["Monitor hybrid virtual machines, containers, and network resources","cloud"],["Monitor and maintain an Azure Virtual Desktop infrastructure","cloud"],["Monitor and optimize Dynamics 365 Contact Center with AI-driven insights","ai"],["Empower customer service representatives in Dynamics 365 Contact Center","business"],["Modern management with Cloud-native Windows Accreditation 2026","cloud"],["Monitor and optimize operational resources in SQL Server","data"],["Configure channels in Dynamics 365 Contact Center","business"],["Monitor and troubleshoot Windows Server environments","cloud"],["Implement an AI- powered contact center with Dynamics 365","ai"],["Monitor AI workloads on Azure","ai"],["Implement AI capabilities in database solutions","ai"],["APL-0502: Perform basic Azure Management Tasks (Security and Monitoring)","security"],["Monitor and troubleshoot an Azure Cosmos DB SQL API solution","data"],["Secure, optimize, and deploy database solutions","data"],["Implement activity and event collection in Microsoft Sentinel","security"],["Observe and troubleshoot apps on Azure","cloud"],["Manage security posture by using Microsoft Defender for Cloud","security"],["Monitor and troubleshoot Azure for SAP workloads","cloud"],["Overview of Azure Stack Hub","cloud"],["Optimize query performance in SQL Server","data"],["Secure Azure application platform services for the cloud and AI security engineer","security"],["Optimize query and operation performance in Azure Cosmos DB SQL API","data"],["Implement security for servers and virtual machines","security"],["Migrate Oracle workloads to Azure","cloud"],["Implement security for AI","security"],["Implement network security controls in Azure","security"],["Implement security for Azure SQL databases","security"],["Implement security for Azure Storage for the cloud and AI security engineer","security"],["Secure Azure Key Vault with defense in depth for the cloud and AI workloads","ai"],["Secure access to resources by using Microsoft Entra","business"],["Deploy and maintain data pipelines and workloads with Azure Databricks","data"],["Secure and govern Unity Catalog objects in Azure Databricks","data"],["Set up and configure an Azure Databricks environment","data"],["Evaluate generative AI applications","ai"],["Operationalize AI responsibly with Azure AI Studio","ai"],["Process financial operations in Business Central","business"],["Manage basic fixed assets transactions in Microsoft Dynamics 365 Business Central","business"],["Use journals in Microsoft Dynamics 365 Business Central","business"],["Process sales and purchasing in Business Central","business"],["Configure sales and purchasing in Business Central","business"],["Get started with Trade in Microsoft Dynamics 365 Business Central","business"],["Configure financials in Business Central","business"],["Set up financial management in Microsoft Dynamics 365 Business Central","business"],["Generate and qualify leads using AI in Dynamics 365 Sales","ai"],["Configure Dynamics 365 Sales for AI-powered selling","ai"],["Desain pembelajaran abad ke-21","business"],["Set up Business Central","business"],["Design and deliver secure Power Platform solutions","business"],["Integrate Dataverse with services and external data","data"],["Enforce security governance and regulatory compliance","security"],["Build automation and agent integrations","ai"],["Manage meetings and calling in Microsoft Teams","cloud"],["Build professional Power Apps experiences","business"],["Extend Dynamics 365 Sales with AI and Power Platform tools","ai"],["Enhance Dynamics 365 Sales with tools and apps","business"],["SC-200: Configure your Microsoft Sentinel environment","security"],["Win deals with AI- powered sales execution in Dynamics 365 Sales","ai"],["Extend Dataverse with code and Azure compute","data"],["Manage chat, teams, channels, and apps in Microsoft Teams","cloud"],["AZ-305: Design identity, governance, and monitor solutions","security"],["Introduction to Microsoft AI models","ai"],["Prepare the environment for a Microsoft Teams deployment","cloud"],["Get started with managing Microsoft Teams","cloud"],["Developing in Agentic AI Systems Part 1 of 2","ai"],["Implement Information Protection","security"],["Implement and manage retention in Microsoft Purview","security"],["Implement resource management security in Azure","security"],["Automate your workflow with GitHub Actions Part 2 of 2","cloud"],["Manage identity and access in Azure Active Directory","security"],["SC-300: Implement an identity management solution","security"],["Microsoft Productivity Accreditation 2026","business"],["APL-2007: Accelerate app development by using GitHub Copilot","ai"],["SC-200: Mitigate threats using Microsoft Purview","security"],["Introduction to service in Dynamics 365","business"],["An AI toolbox for trainers","ai"],["Windows Server 2025 Accreditation 2026","cloud"],["Deploy and manage Active Directory Domain Services","cloud"],["Deploy and manage identity infrastructure","security"],["Implement Windows Server IaaS VM Identity","security"],["Automate your workflow with GitHub Actions","cloud"],["Secure networking","network"],["Microsoft Endpoint Manager fundamentals","network"],["AZ-305: Design business continuity solutions","business"],["Manage Network Access for AI workloads","ai"],["Active Directory Domain Services","cloud"],["Design and develop database solutions","data"],["Implement a Lakehouse with Microsoft Fabric","data"],["Secure and govern analytics data in Microsoft Fabric","data"],["Manage and optimize a Microsoft Fabric environment","data"],["AI in special education","ai"],["Prepare and process data with Azure Databricks","data"],["Secure your cloud data","data"],["Developing in agentic AI systems part 2 of 2","ai"],["Build and operate machine learning solutions with Azure Databricks","ai"],["Work with data warehouses using Microsoft Fabric","data"],["Get started with Python programming: Part 2 - building programs","programming"],["Implement Real-Time Analytics with Microsoft Fabric","data"],["AI and Microsoft Copilot for Security","security"],["SC-200: Mitigate threats using Microsoft Copilot for Security","security"],["Manage and secure Microsoft 365 AI services","ai"],["Govern and secure Microsoft 365 tenants and workloads","cloud"],["Configure and manage Microsoft 365 tenants and workloads","cloud"],["SC-100: Design solutions that align with security best practices and priorities","security"],["Deploy and operate Microsoft Security Copilot","security"],["Create an AI agent with Microsoft Foundry","ai"],["AZ-400: Define and implement continuous integration","business"],["Exploring basic computer concepts","business"],["Manage application secrets and configuration for AI solutions","ai"],["Get started with Windows PowerShell","business"],["Manage data compliance for Copilot for Microsoft 365","security"],["MS-102 Manage compliance in Microsoft 365","security"],["MS-102 Implement compliance in Microsoft 365","security"],["MS-102 Explore data governance in Microsoft 365","data"],["MS-102 Implement threat protection by using Microsoft 365 Defender","security"],["MS-102 Manage your security services in Microsoft 365 Defender","security"],["MS-102 Explore security metrics in Microsoft 365 Defender","security"],["Manage data security for Copilot for Microsoft 365","security"],["MS-102 Implement identity synchronization","security"],["Manage your Microsoft 365 tenant","cloud"],["MS-102 Configure your Microsoft 365 tenant","cloud"],["Get started with data engineering on Azure","data"],["Elevate Educator - Explorer (General)","business"],["Audit and search activity in Microsoft Purview","security"],["AZ-400: Work with Git for enterprise DevOps","cloud"],["Responsible use of artificial intelligence in education","ai"],["Get Started Querying with Transact-SQL","data"],["Operationalize generative AI applications (GenAIOps)","ai"],["AZ-305 Microsoft Azure Architect Design Prerequisites","cloud"],["Extend Microsoft 365 Copilot in Copilot Studio","ai"],["Describe the basic concepts of cybersecurity","security"],["Explore analytics data stores in Microsoft Fabric","data"],["Introduction to Datacenter","data"],["Introduction to cloud infrastructure: Apply Azure skills in guided projects","cloud"],["GitHub Foundations Part 2 of 2","programming"],["Windows 11 Pro Accreditation 2026","business"],["GitHub fundamentals - Administration basics and product features Part 1 of 2","programming"],["AZ-104: Monitor and back up Azure resources","cloud"],["Create and engage with AI","ai"],["Manage and design AI","ai"],["Build web apps with ASP.NET Core for beginners","programming"],["Automate and extend your solutions with AI in Microsoft Power Automate","ai"],["Learn the basics of Power BI Desktop, Power Automate, and PowerApps","data"],["Build intelligent apps and portals with Microsoft Power Apps","business"],["Build your data model with Microsoft Dataverse","data"],["Get started with AI-first solutions in Microsoft Power Platform","ai"],["SC-200: Mitigate threats using Microsoft 365 Defender","security"],["Delegate work with Copilot Cowork","ai"],["Get Started with Python Programming: Part 1 - Fundamentals","programming"],["Architect AI solutions for business productivity","ai"],["Create machine learning models","ai"],["Build web pages with HTML and CSS for beginners","programming"],["Deliver cloud-hosted desktops using Azure Virtual Desktop and Windows 365","cloud"],["Extend endpoint capabilities using Microsoft Intune Suite","cloud"],["Support operational excellence and readiness using Microsoft Intune","data"],["Automate and optimize endpoint management using Microsoft Intune","cloud"],["Protect devices using Microsoft Intune","cloud"],["Manage applications using Microsoft Intune","cloud"],["Manage and maintain devices using Microsoft Intune","cloud"],["Prepare infrastructure for devices using Microsoft Intune and Microsoft Entra ID","cloud"],["SC-200: Mitigate threats using Microsoft Defender for Cloud","security"],["Introduction to generative AI for trainers","ai"],["Microsoft Azure Data Fundamentals: Explore modern data warehouse analytics in Azure","data"],["Introduction to AI literacy","ai"],["Build a foundation to extend Microsoft 365 Copilot","ai"],["Microsoft Security, Compliance, and Identity Fundamentals: Describe the capabilities of Microsoft Identity and access management solutions","security"],["Create and run simple C# console applications (Get started with C#, Part 2)","programming"],["Debug C# console applications (Get started with C#, Part 6)","programming"],["AZ-104: Configure and manage virtual networks for Azure administrators","cloud"],["Introduction to Azure application delivery services","cloud"],["AZ-104: Manage identities and governance in Azure","cloud"],["Microsoft Security, Compliance, and Identity Fundamentals: Describe the capabilities of Microsoft compliance solutions","security"],["GitHub Foundations","programming"],["AZ-104: Deploy and manage Azure compute resources","cloud"],["AZ-104: Implement and manage storage in Azure","cloud"],["Microsoft Educator academy","business"],["Evaluate, publish, and manage agents in Microsoft Copilot Studio (GitHub Copilot)","ai"],["Design and build connected agent solutions in Microsoft Copilot Studio (GitHub Copilot)","ai"],["Integrate agents with enterprise systems in Microsoft Copilot Studio (GitHub Copilot)","ai"],["Automate business processes with workflows and agents in Microsoft Copilot Studio (GitHub Copilot)","ai"],["Design and configure agents in Microsoft Copilot Studio (GitHub Copilot)","ai"],["Microsoft Security, Compliance, and Identity Fundamentals: Describe the capabilities of Microsoft security solutions","security"],["Create methods in C# console applications (Get started with C#, Part 5)","programming"],["End-to-end machine learning operations (MLOps) with Azure Machine Learning","ai"],["Use DAX in Power BI Desktop","data"],["AI in education","ai"],["Work with variable data in C# console applications (Get started with C#, Part 4)","data"],["Ingest data with Microsoft Fabric","data"],["Microsoft Azure Data Fundamentals: Explore non-relational data in Azure","data"],["Manage and secure Power BI","data"],["GitHub Copilot Fundamentals Part 2 of 2","ai"],["Add logic to C# console applications (Get started with C#, Part 3)","programming"],["AI Fluency","ai"],["Design effective reports in Power BI","data"],["Microsoft Azure Data Fundamentals: Explore relational data in Azure","data"],["Understand data concepts","data"],["Model data with Power BI","data"],["Microsoft Security, Compliance, and Identity Fundamentals: Describe the concepts of security, compliance, and identity","security"],["Drive business value with AI solutions","ai"],["Explore the business value of generative AI solutions","ai"],["Write your first code using C# (Get started with C#, Part 1)","programming"],["Implement no-code Copilot agents in Microsoft 365 SharePoint","ai"],["Enhance your productivity with prebuilt Microsoft 365 Copilot agents","ai"],["AI security fundamentals","security"],["Transform your business with Microsoft AI","ai"],["GitHub responsible AI","ai"],["Microsoft Azure Data Fundamentals: Explore core data concepts","data"],["MS-4021 Copilot Immersion Experience","ai"],["Optimize business processes with Microsoft 365 Copilot","ai"],["Introduction to AI Skills for nonprofits","ai"],["Develop natural language processing solutions with Azure AI Services","ai"],["Prepare data for analysis","data"],["AZ-104: Prerequisites for Azure administrators","cloud"],["GitHub Copilot Fundamentals - Understand the AI pair programmer","ai"],["Explore Microsoft 365 Copilot and agent administration","ai"],["Explore Microsoft 365 administration","cloud"],["Transform business workflows with generative AI","ai"],["Explore Microsoft 365 Copilot Business Chat","ai"],["Explore the fundamentals of Microsoft Power Platform","business"],["Manage the Microsoft Power Platform environment","business"],["Empower your workforce with Copilot for Microsoft 365 Use Cases","ai"],["Develop AI agents on Azure","ai"],["Extract insights from visual data on Azure","data"],["Develop computer vision solutions with Microsoft Foundry","ai"],["Azure Fundamentals: Describe Azure architecture and services","cloud"],["AI concepts for developers and technology professionals","ai"],["Get started with Microsoft data analytics","data"],["Develop generative AI apps in Azure","ai"],["Draft, analyze, and present with Microsoft 365 Copilot","ai"],["Get started with AI apps and agents on Azure","ai"],["Azure Fundamentals: Describe Azure management and governance","cloud"],["Microsoft Azure Fundamentals: Describe cloud concepts","cloud"],["Elevate Educator - Expert (AI)","business"],["Elevate Educator - Expert (General)","business"],["Elevate Educator - Explorer (AI)","business"],["Work smarter with AI","ai"]],"aws":[["AWS Technical Essentials","cloud"],["AWS Security – Encryption Fundamentals","security"],["AWS Security Incident Response Overview","security"],["Introduction to AWS DevOps Agent","ai"],["Amazon DynamoDB Service Primer","data"],["Amazon RDS Service Primer","data"],["Amazon Redshift Service Primer","data"],["Amazon Aurora Service Primer","data"],["Amazon DynamoDB Getting Started","data"],["Amazon CloudFront Getting Started","cloud"],["Planning a Machine Learning Project","ai"],["Amazon ElastiCache Getting Started","cloud"],["Introduction to Database Migration","data"],["AWS Simple Queue Service (SQS) Getting Started","cloud"],["Amazon Route 53 Getting Started","cloud"],["Amazon Simple Notification Service (SNS) Getting Started","cloud"],["Amazon AppStream 2.0 Getting Started","cloud"],["Amazon Connect Getting Started","cloud"],["Introduction to Amazon OpenSearch optimized for log analytics","data"],["AWS CloudTrail Getting Started","cloud"],["AWS Organizations Getting Started","cloud"],["Amazon EventBridge Getting Started","cloud"],["AWS Database Migration Service (AWS DMS) Getting Started","data"],["AWS Control Tower Getting Started","cloud"],["AWS CloudTrail Lake Getting Started","cloud"],["Trails for AWS CloudTrail Getting Started","cloud"],["AWS Step Functions Getting Started","cloud"],["Amazon HealthLake Getting Started","cloud"],["Amazon CloudWatch Getting Started","cloud"],["Amazon WorkSpaces Getting Started","cloud"],["API Gateway Getting Started","programming"],["Amazon Kinesis Data Streams - Getting Started","data"],["AWS CloudFormation Getting Started","cloud"],["Amazon EBS Getting Started","cloud"],["AWS Backup Getting Started","cloud"],["Amazon Elastic File Service (Amazon EFS) Getting Started","cloud"],["Amazon Kinesis Video Streams - Getting Started","cloud"],["Amazon Athena Getting Started","cloud"],["AWS Glue Getting Started","cloud"],["Amazon GuardDuty Getting Started","cloud"],["Getting Started with Administering Amazon QuickSight","cloud"],["Amazon ECS Getting Started","cloud"],["Amazon Bedrock Getting Started","ai"],["AWS WAF Getting Started","cloud"],["AWS Fargate Getting Started","cloud"],["Amazon Elastic Kubernetes Service (EKS) Getting Started","cloud"],["Introduction to Amazon Athena","cloud"],["AWS Identity and Access Management - Cognito Getting Started","security"],["Amazon EKS Anywhere Getting Started","cloud"],["AWS Secrets Manager Getting Started","cloud"],["AWS Systems Manager Getting Started","cloud"],["Amazon FSx Getting Started","cloud"],["Amazon Rekognition Getting Started","cloud"],["Amazon ECR Getting Started","cloud"],["Amazon MQ Getting Started","cloud"],["Amazon Lex Getting Started","cloud"],["Amazon CloudHSM Getting Started","cloud"],["Amazon Polly Getting Started","cloud"],["Amazon Simple Email Service (Amazon SES) Getting Started","cloud"],["Amazon DevOps Guru Getting Started","cloud"],["Amazon Translate Getting Started","cloud"],["Amazon Transcribe Getting Started","cloud"],["Amazon Macie - Getting Started","cloud"],["Amazon Braket Getting Started","cloud"],["AWS Key Management Service Getting Started","cloud"],["AWS CodePipeline Getting Started","cloud"],["Amazon Managed Streaming for Apache Kafka (MSK) Getting Started","cloud"],["AWS AppSync Getting Started","cloud"],["Amazon SageMaker AI Getting Started","ai"],["Getting Started with AWS IoT","cloud"],["Amazon Data Firehose Getting Started","data"],["Getting Started with Amazon Detective","cloud"],["AWS Config Getting Started","cloud"],["Intro to AWS Elastic Beanstalk","cloud"],["Amazon OpenSearch Service Getting Started","cloud"],["AWS Cloud Economics for Healthcare","cloud"],["Getting Started with AWS IoT SiteWise","cloud"],["Amazon Lightsail Getting Started","cloud"],["AWS Amplify Getting Started","cloud"],["Getting Started with AWS Elemental MediaConnect","cloud"],["Amazon Neptune Getting Started","cloud"],["AWS DataSync Getting Started","data"],["Job Roles in the Cloud","cloud"],["Getting Started with AWS Auto Scaling","cloud"],["Amazon DocumentDB (with MongoDB Compatibility) Getting Started","data"],["Explore the value and benefits of SAP Cloud ERP on AWS","cloud"],["AWS X-Ray Getting Started","cloud"],["Amazon Application Recovery Controller Getting Started","cloud"],["Introduction to Amazon Connect Health","cloud"],["Amazon Aurora Getting Started","data"],["AWS Storage Gateway Getting Started","cloud"],["Amazon Bedrock AgentCore Getting Started","ai"],["Amazon API Gateway for Serverless Applications","cloud"],["AWS Elastic Disaster Recovery Getting Started","cloud"],["Introduction to Decoupled Applications","business"],["Amazon DataZone Getting Started","data"],["Amazon DynamoDB Accelerator (DAX) Getting Started","data"],["Elastic Load Balancing (ELB) Getting Started","cloud"],["Cloud for Small Business Owners","cloud"],["Amazon EC2 Auto Scaling Getting Started","cloud"],["Amazon File Cache Getting Started","cloud"],["Amazon Connect Operations","cloud"],["AWS Directory Service Getting Started","cloud"],["Amazon Fraud Detector Getting Started","cloud"],["AWS Snowball Getting Started","cloud"],["Amazon Keyspaces Getting Started","cloud"],["Amazon Connect Contact Lens Getting Started","cloud"],["AWS HealthOmics Getting Started","cloud"],["AWS Shield Getting Started","cloud"],["AWS Wickr Getting Started","cloud"],["Amazon Inspector - Getting Started","cloud"],["Amazon RDS for SQL Server Getting Started","data"],["AWS Firewall Manager Getting Started","cloud"],["Kiro Getting Started","business"],["AWS Elemental MediaConvert Getting Started","cloud"],["AWS Network Firewall Getting Started","cloud"],["AWS Elemental MediaTailor Getting Started","cloud"],["Getting Started with AWS Elemental MediaPackage","cloud"],["Getting Started with DevOps on AWS","cloud"],["AWS Elemental Link - Getting Started","cloud"],["AWS Lambda Getting Started","cloud"],["Getting Started with Amazon Verified Permissions","cloud"],["Introduction to AWS Batch","cloud"],["Introduction to AWS Elemental MediaConnect","cloud"],["Getting Started with AWS Cloud Essentials","cloud"],["AWS Budgets Getting Started","cloud"],["Amazon Managed Grafana - Getting Started","cloud"],["AWS Transit Gateway Getting Started","cloud"],["AWS Elemental Live - Foundations","cloud"],["Getting Started with Cloud Acquisition","cloud"],["Amazon RDS for MySQL Getting Started","data"],["Application Load Balancer Getting Started","business"],["AWS Quick Getting Started","cloud"],["Amazon RDS for Oracle Getting Started","data"],["Amazon GameLift Getting Started","cloud"],["Getting Started with Bottlerocket","business"],["Amazon Redshift Getting Started","data"],["Getting Started with AWS Transform","cloud"],["Getting Started with AWS Support","cloud"],["Getting Started with AWS Cloud WAN","cloud"],["Getting Started with Amazon Personalize","cloud"],["Getting Started with Amazon Augmented AI","ai"],["Getting Started with AWS RTB Fabric","data"],["AWS Free Tier Getting Started","cloud"],["Getting Started with Tag Enrichment for AWS Health Events","cloud"],["Getting Started with AWS Storage","cloud"],["AWS Object Storage Services Getting Started","cloud"],["Getting Started with AWS B2B Data Interchange","data"],["AWS Migration Evaluator Getting Started","cloud"],["Getting Started with Amazon Aurora DSQL","data"],["Amazon FSx for NetApp ONTAP Primer","cloud"],["AWS Savings Plans Getting Started","cloud"],["AWS Transform MGN Getting Started","cloud"],["Getting Started with AWS Clean Rooms","cloud"],["Amazon Elastic File System (Amazon EFS) Primer","cloud"],["AWS App Studio Getting Started","cloud"],["AWS Storage Services - Portfolio Introduction","cloud"],["AWS Block Storage Services Getting Started","cloud"],["AWS Hybrid Storage Services Getting Started","cloud"],["AWS Elemental MediaLive Primer","cloud"],["AWS File Storage Services Getting Started","cloud"],["AWS Edge Storage, Data Transfer, and File Transfer Services Getting Started","data"],["AWS Storage Data Protection Services Getting Started","data"],["AWS Elemental MediaConvert Primer","cloud"],["[RETIRING - 2026-12-01] Introduction to AWS Continuum","cloud"],["Amazon FSx for Windows File Server Primer","cloud"],["Generative AI Workloads on AWS AI Chips - Trainium and Inferentia","ai"],["Introduction to Global Resolver for Private Connections","business"],["AWS DataSync Primer","data"],["Introduction to AWS Credit Split and Transfer","cloud"],["Introduction to Credits, Savings Plans and Reserved Instances Sharing","business"],["Amazon Elastic Block Store (Amazon EBS) Primer","cloud"],["Introduction to AWS Emulator","cloud"],["AWS AI Chips - Trainium and Inferentia Fundamentals","ai"],["Introduction to Intelligent Ingestion","business"],["AWS Backup Primer","cloud"],["AWS Graviton Processors Fundamentals","cloud"],["AWS ECS Gateway Foundations","cloud"],["Faster and Safer Infrastructure Deployment with AWS CloudFormation and CDK","cloud"],["Introduction to Agent Mode Expansion for End-to-End Procurement","ai"],["Introduction to Strands Box","business"],["[RETIRING - 2026-12-24] AWS Free Tier: Introduction to Managing Services","cloud"],["AWS Migration Hub Primer","cloud"],["[RETIRING - 2026-12-24] AWS Free Tier: Introduction to Monitoring Services","cloud"],["[RETIRING - 2026-12-24] AWS Free Tier: Introduction to Offerings","cloud"],["AWS AI Business Strategist - Measure and Demonstrate AI Business Value","ai"],["Amazon Bedrock Data Automation (BDA)","ai"],["Amazon API Gateway – Simply Explained","cloud"],["Amazon Bedrock Guardrails for Prompt Injection Attacks","ai"],["Build Trustworthy AI - Amazon Bedrock Guardrails Automated Reasoning checks","ai"],["AWS AI Business Strategist - Develop AI Strategies That Align with Business Objectives","ai"],["Amazon WorkSpaces Primer","cloud"],["Agentic AI Simply Explained","ai"],["Amazon FSx for Lustre Primer","cloud"],["A Day in the Life of an Everyday User with Amazon Quick","cloud"],["A day in the life of CxO with Amazon Quick","cloud"],["AWS Snowball Edge Primer","cloud"],["A day in the life of Middle Manager with Amazon Quick","cloud"],["Introduction to Capacity Manager for Amazon EC2","cloud"],["Cost-effective multilingual audio transcription at scale with Parakeet-TDT and AWS Batch","cloud"],["A leader's guide to accelerating large-scale migration - AWS re:Invent 2025","cloud"],["Amazon Connect Instance Fundamentals","cloud"],["A leader's guide to achieving compliance through software excellence - AWS re:Invent 2025","security"],["Amazon Connect Routing Fundamentals","cloud"],["AWS Transform for mainframe Fundamentals","cloud"],["A leader's guide to advanced team structures in an agentic world - AWS re:Invent 2025","ai"],["AWS Identity and Access Management - Identity Center Getting Started","security"],["A leader's guide to advanced mental models and mechanisms - AWS re:Invent 2025","cloud"],["A leader's guide to agentic AI - AWS re:Invent 2025","ai"],["A leader's guide to data strategy in the era of agentic AI - AWS re:Invent 2025","ai"],["A leader's guide to AI strategy and implementation - AWS re:Invent 2025","ai"],["A leader's guide to AI-powered FinOps - AWS re:Invent 2025","ai"],["A leader's guide to cloud-native application modernization - AWS re:Invent 2025","cloud"],["AWS Cloud Essentials for Business Leaders","cloud"],["A leader's guide to emerging technologies: From insights to rapid action - AWS re:Invent 2025","data"],["Accelerate agentic application development with a full-stack starter template for Amazon Bedrock AgentCore","ai"],["A leader's guide to navigating multicloud strategies and decisions - AWS re:Invent 2025","cloud"],["AWS Quick for Operations Professionals","cloud"],["Accelerate foundation model development with one-click observability in Amazon SageMaker HyperPod","ai"],["Accelerate Generative AI Inference on Amazon SageMaker AI with G7e Instances","ai"],["Introduction to Kiro powers","business"],["Accelerating generative AI development with fully managed MLflow 3.0 on Amazon SageMaker AI","ai"],["Accelerating aircraft IFEC diagnostics with agentic AI on AWS","ai"],["Software Development with Amazon Q Developer","cloud"],["Accelerating AWS Network Firewall troubleshooting with AWS DevOps Agent","ai"],["Introduction to AWS AI Factories","ai"],["Adaptive sampling with AWS X-Ray to capture critical spans","cloud"],["Addressing CLR assembly deprecation in Amazon RDS for SQL Server","data"],["Improve bot accuracy with Amazon Lex Assisted NLU","cloud"],["AWS AI Business Strategist - Responsible AI Principles and Dimensions","ai"],["The Rise of GeoAI - Esri on AWS","ai"],["Introduction to Amazon Nova Forge","cloud"],["Amazon Nova 2: Understanding Models","cloud"],["Introduction to Amazon EC2 P6e-GB300 UltraServers","cloud"],["Amazon SageMaker Unified Studio Foundations","ai"],["Introduction to AWS Security Agent (Tech Preview)","security"],["Choosing your AWS identity service","security"],["Advanced Architecting on AWS - Online Course Supplement","cloud"],["Amazon Connect Custom Contact Control Panel Fundamentals","cloud"],["Amazon Connect Flows Lambda Integrations Fundamentals","cloud"],["Amazon Connect Metrics & Analytics","data"],["Advanced features of Amazon Aurora PostgreSQL (Part 1)","data"],["AWS Spotlight Day - Partner sales plays, co-build your GTM offerings solutions & co-sell with AWS (Sales Track) - Business","cloud"],["Advanced CloudFormation: Macros","cloud"],["Advanced features of Amazon Aurora PostgreSQL (Part 2)","data"],["AWS Spotlight Day - AWS for VMware pathways, Use cases and customer expectations (Sales Track) - Business","cloud"],["Advanced PostgreSQL for Amazon Aurora and Amazon RDS Assessment","data"],["Advanced Prompt Caching and Response Optimization","ai"],["AWS Transform for.NET Getting Started","cloud"],["AWS Database Offerings","data"],["AWS AI Business Strategist - Position AI for Competitive Advantage","ai"],["Cloud for Risk and Compliance Executives","security"],["Introduction to the AWS Cloud Adoption Framework (CAF)","cloud"],["Introduction to Claude Platform on AWS","cloud"],["AWS Cloud Economics for Banking","cloud"],["Checkpointless Training on Amazon SageMaker HyperPod","ai"],["Automation with Amazon Nova Act","cloud"],["Working with Indexes in DynamoDB","data"],["Working with AWS Distributors","cloud"],["Why run your Kubernetes workloads on Amazon's Elastic Kubernetes Service (EKS)?","cloud"],["Which AI tool for which FinOps Use Case?","ai"],["AWS Quick for IT Professionals","cloud"],["Compute Cost Optimization Services","business"],["Advanced SQL and Database Design","data"],["Advanced Testing Practices Using AWS DevOps Tools","cloud"],["Advanced Tool Use Integration with Amazon Bedrock Models","ai"],["Agent Evaluation Metric for multi-turn conversations","ai"],["Well-Architected For Enterprises","business"],["Web Search on Amazon Bedrock AgentCore","ai"],["Video Streaming Concepts: AWS Media Services","cloud"],["Agentic AI Foundations - Course Introduction","ai"],["Agentic AI Solutions with AWS Messaging Services - Amazon SNS, SQS, and MQ","ai"],["VectorDB vs GraphDB for Gen AI Agents","ai"],["Using AWS Solutions: AWS Cloud Migration Factory","cloud"],["Using Apache Sedona with AWS Glue to process billions of daily points from a geospatial dataset","data"],["Using Amazon GameLift FleetIQ for Game Servers","cloud"],["Use open weight models as your AI coding agent with Amazon Bedrock","ai"],["Use CloudWatch syslog and Log Alarms to give AWS DevOps Agent on-premises visibility","ai"],["Unlocking Telecom Innovation with AWS: NFVI, CNFI, and Generative AI Use Cases","ai"],["Unlock powerful call center analytics with Amazon Nova foundation models","data"],["Unlock license mobility with Bring Your Own Media on fully managed Amazon RDS for SQL Server","data"],["Unleashing Agentic AI Analytics on Amazon SageMaker with Amazon Athena and Amazon Quick","ai"],["Understanding Placement Groups","business"],["Understanding AWS Networking Gateways","cloud"],["Understanding Amazon EBS Volume Encryption","cloud"],["Turn Your Amazon CloudWatch Alarms into Actionable Signals","cloud"],["Tuning and Troubleshooting Amazon Bedrock Guardrails","ai"],["Transform Live Video for Mobile Audiences with AWS Elemental Inference","cloud"],["Transform AWS Support Case Workflows with Kiro CLI","cloud"],["Transfer Amazon S3 data from commercial AWS Regions to AWS European Sovereign Cloud using AWS DataSync Enhanced mode","data"],["Threat Modeling for Builders Workshop","security"],["The Role of Vector Databases in Generative AI Applications","ai"],["AWS Cloud Essentials for Business Leaders - Telecommunications","cloud"],["Introduction to Amazon CloudWatch Synthetics","cloud"],["Security Hub adds AI workload protection and multicloud support for Microsoft Azure","security"],["Introduction to Simplified Onboarding Experience for Amazon SageMaker AI","ai"],["AWS Cloud Economics for Startups","cloud"],["Introduction to Esri on AWS","cloud"],["Introduction to SageMaker Unified Studio - Local IDE VS Code and Kiro Integration","ai"],["Amazon Connect Architecture Fundamentals","cloud"],["Amazon Connect Agent Applications Fundamentals","ai"],["AWS AI Business Strategist - Scale AI from Pilots to Enterprise-wide Deployments","ai"],["Installing AWS Outposts Servers","cloud"],["Introduction to AWS FinOps Agent (preview)","ai"],["Migrating VMware Workloads to AWS","cloud"],["SaaS Business Fundamentals","business"],["AWS Security Incident Response - User Training","security"],["AWS Command Line Interface (AWS CLI) Getting Started","cloud"],["Introduction to AWS Transform - continuous modernization","cloud"],["Introduction to AWS Transform assessments","cloud"],["Kiro in Action: A Developer's Walkthrough","programming"],["AWS Quick for Legal Professionals","cloud"],["Introduction to Cohere on Amazon SageMaker","ai"],["Amazon Connect Administration","cloud"],["AWS for Media & Entertainment Content Production Security Essentials","security"],["AWS for RISE with SAP Introduction","cloud"],["AWS IPv6 Fundamentals and VPC Connectivity","cloud"],["Introduction to EC2 Application Status Checks","cloud"],["Amazon EC2 Basics","cloud"],["The Associate Cert Playbook: Your 12 month plan for all 5 Associate Certs","business"],["The Amazon EKS Cluster","cloud"],["Testing application resilience with Amazon SQS and AWS Fault Injection Service","cloud"],["Sustainability Transformation with AWS","cloud"],["Sustainability Strategies with Generative AI","ai"],["Subnets, Gateways, and Route Tables Explained","business"],["Streamline GitHub workflows with generative AI using Amazon Bedrock and MCP","ai"],["Streamline deep learning environments with Amazon Q Developer and MCP","ai"],["Streaming CloudWatch metrics to VPC-based OpenTelemetry collectors using Lambda","cloud"],["Strands Shell: Sandboxed Agent Execution for Production Workloads","ai"],["Specification-driven composition for flexible data workflows","data"],["Spec-Driven Development with Kiro","programming"],["Spatial Data Management on AWS","data"],["Simplifying Prometheus metrics collection across your AWS infrastructure","cloud"],["Simplifying and modernizing home search at Compass with Amazon OpenSearch Service","cloud"],["Simplify model selection in Amazon Bedrock with the open source Model Profiler","ai"],["Simplify AWS Control Tower governance with enhanced AWS CloudFormation Hooks","cloud"],["Shift-Left Tag Compliance using AWS Organizations and Terraform","security"],["Shared infrastructure, isolated tenants: Pool model multi-tenancy with Amazon Bedrock AgentCore","ai"],["API and AI Security on AWS: From Discovery to Protection","security"],["Introduction to Automatic Cataloging of Amazon SageMaker AI Assets in AWS Glue Data Catalog","ai"],["Introduction to AWS Systems Manager Cloud Extensions","cloud"],["AWS Continuum for Code Vulnerabilities: Finding and Proving Exploitable Risk","cloud"],["Introduction to AWS Payments Manager","cloud"],["AWS Backup Support On Premises and Self-Managed Workloads Fundamentals","cloud"],["Monitor AWS Quick Usage and Agent Activity with Native Datasets","ai"],["Introduction to Amazon Connect Customer Testing and Simulation","cloud"],["Introduction to AWS Glue Data Catalog Lineage","data"],["Migrating to AWS Graviton","cloud"],["AWS Transform for mainframe - The Reimagine journey","cloud"],["Introduction to Amazon Connect Customer Predictive Intent","cloud"],["Introduction to AWS Amplify","cloud"],["Assembling the Complete AI Stack - Optimizing Your AI Hardware on AWS","ai"],["Managing Certificates Across Your AWS Organization with ACM Plans","cloud"],["Establishing enterprise governance for Agentic AI workloads","ai"],["PostgreSQL Extensions","data"],["Amazon Aurora Serverless V2","data"],["Retrieval Augmented Generation options on AWS","ai"],["Amazon S3 Getting Started","cloud"],["Amazon RDS for MariaDB Getting Started","data"],["Amazon Security Lake Getting Started","security"],["Generative AI for Executives","ai"],["Amazon EMR Getting Started","cloud"],["AWS Networking Basics","cloud"],["Amazon EC2 Getting Started","cloud"],["AWS Lambda Foundations","cloud"],["Amazon Connect Contact Lens Fundamentals","cloud"],["AWS Transfer Family Getting Started","cloud"]],"cisco":[["AI Fundamentals: Foundations for Understanding AI","ai"],["AI Power User Launchpad","ai"],["Build Your Resume with AI","ai"],["C++ Advanced","programming"],["C++ Essentials 1","programming"],["C++ Essentials 2","programming"],["Computer Hardware Basics","network"],["Core Generative AI Skills","ai"],["Create Digital Content – Communicate and Collaborate Online","business"],["Creating Compelling Reports","business"],["Cyber Threat Management","security"],["Cybersecurity Defense Analyst Career Path","security"],["Data Analytics Essentials","data"],["Data Science Essentials with Python","data"],["Digital Awareness","business"],["Digital Safety and Security Awareness","security"],["Discovering Entrepreneurship","business"],["Endpoint Security","security"],["Engaging Stakeholders for Success","business"],["English for IT 1","business"],["English for IT 2","business"],["English for IT: Needs and Responsibilities","business"],["English for IT: People and Quantities","business"],["Ethical Hacker","security"],["Exploring Internet of Things with Cisco Packet Tracer","network"],["Exploring Networking with Cisco Packet Tracer","network"],["Find Insights with AI","ai"],["Fundamentos de Linux","network"],["Getting Started with Cisco Packet Tracer","network"],["Hardware and Upgrade Support","network"],["HTML Essentials","programming"],["Introduction to Cybersecurity","security"],["Introduction to Data Science","data"],["Introduction to Greenhouse Gas Accounting for IT","business"],["Introduction to IoT","network"],["Introduction to Modern AI","ai"],["IT Customer Support Basics","business"],["JavaScript Essentials 1","programming"],["JavaScript Essentials 2","programming"],["Launching a Business Venture","business"],["Learn with AI","ai"],["Linux Essentials","network"],["Linux Unhatched","network"],["Managing a Business Venture","business"],["Network Addressing and Basic Troubleshooting","network"],["Network Defense","security"],["Network Support and Security","security"],["Networking Basics","cloud"],["Networking Devices and Initial Configuration","network"],["Operating Systems Basics","network"],["Operating Systems Support","network"],["Optimizing Generative AI","ai"],["Prompt Like an Engineer","ai"],["Python Essentials 1","programming"],["Python Essentials 2","programming"],["Security and Connectivity Support","security"],["Using Computer and Mobile Devices","network"],["CSS Essentials","programming"]],"ibm":[["AI Literacy","ai"],["Natural and Artificial Language Processing","business"],["Enterprise Design Thinking Practitioner","business"],["Cybersecurity Fundamentals","security"],["Agile Explorer","business"],["Data Fundamentals","data"],["Data Literacy","data"],["Cloud Computing Fundamentals","cloud"],["Fundamentals of Sustainability and Technology","business"],["Digital Literacy","business"],["Digital Mindset","business"],["Web Development Fundamentals","programming"],["Getting Started with Data","data"],["Project Management Fundamentals","business"],["Quantum Enigmas","business"],["Getting Started with Cybersecurity","security"],["Lifelong Professional Skills","business"],["Information Technology Fundamentals","business"],["Explore Emerging Tech","business"],["Working in a Digital World: Professional Skills","business"],["IBM Quantum Safe Academy Orientation","business"],["Getting Started with Generative AI","ai"],["Customer Engagement Fundamentals","business"],["IBM Quantum Safe Academy Foundation","business"],["Team Essentials for Designing AI Solutions","ai"],["User Experience Design Fundamentals","business"],["AI Foundations for Educators","ai"],["Digital Marketing","business"],["Generative AI in Action","ai"],["Generative AI Essentials: Using LLMs to Work with Data","ai"],["Make Agentic AI Work for You","ai"],["Generative AI Content Creation","ai"],["Career Management Essentials","business"],["Cybersecurity Architecture","security"],["AI Skills for Everyday Productivity Certificate","ai"],["Build Smarter AI with Embeddings","ai"],["AI Applications","ai"],["Applied AI in the Classroom","ai"],["Craft Precise Prompts for AI Models","ai"],["Retrieval-Augmented Generation for Enhanced AI Outputs","ai"],["Professional Growth and Future Readiness with AI","ai"],["Data Classification and Summarization Using IBM Granite","ai"]],"hp":[["Data Storytelling Basics","data"],["Strategic Planning in the AI Age","ai"],["Critical Thinking in the AI Era","ai"],["Professional Networking for Career Growth","network"],["AI for Business Professionals","ai"],["Business Email","business"],["AI for Beginners","ai"],["Customer Experience (CX) for Business Success","business"],["Agile Project Management","business"],["Introduction to Cybersecurity Awareness","security"],["Resume Writing and Job Interviewing","business"],["Effective Leadership","business"],["Data Science & Analytics","data"],["Introduction to Digital Business Skills","business"],["Unique Value Proposition","business"],["Your Target Audience","business"],["Effective Presentations","business"],["Circular Economy","business"],["Starting a Small Business","business"],["Selling Online","business"],["Cash Flow","business"],["Social Entrepreneurship","business"],["Effective Business Websites","business"],["Basics of Finance","business"],["Profit and Loss","business"],["Growth Engine for Your Business","business"],["Customer Relationship Management","business"],["3D Printing","business"],["Success Mindset","business"],["The Art of Sales","business"],["Design Thinking","business"],["Finding Funding","business"],["Inventory Management","business"],["Marketing Benefits vs. Features","business"],["Social Media Marketing","business"],["Sales Forecasting","business"],["Business Communications","business"],["IT for Business Success","business"]],"kaggle":[["Intro to Programming","programming"],["Python","programming"],["Intro to Machine Learning","ai"],["Pandas","data"],["Intermediate Machine Learning","ai"],["Data Visualization","data"],["Feature Engineering","business"],["Intro to SQL","data"],["Advanced SQL","data"],["Intro to Deep Learning","ai"],["Computer Vision","ai"],["Time Series","business"],["Data Cleaning","data"],["Intro to AI Ethics","ai"],["Geospatial Analysis","business"],["Machine Learning Explainability","ai"],["Intro to Game AI and Reinforcement Learning","ai"]],"sharh":[["Taysir al-Wushul Syarah Tsalatsah al-Ushul","islamic"],["Syarah al-Qawa'id al-Arba'","islamic"],["Syarah al-Arba'in al-Nawawiyyah","islamic"],["Syarah Tuhfat al-Athfal","islamic"],["Syarah Syuruth al-Shalah","islamic"],["Syarah Manzumah al-Baiquni","islamic"],["Syarah Qasidah Abi Ishaq al-Ilbiri","islamic"],["Syarah al-Waraqat","islamic"],["Syarah Unwan al-Hikam","islamic"],["Dawrah fi Ilm al-Fara'idh","islamic"],["Syarah al-Aqidah al-Thahawiyyah","islamic"],["Dawrah fi Fiqh al-Shiyam","islamic"],["Dawrah fi Fiqh al-Hajj","islamic"],["Syarah Qawa'id al-Asma' wa al-Shifat","islamic"],["Adab Thalib al-Ilm","islamic"],["Dawrah fi al-Qa'idah al-Madaniyyah","islamic"]],"huggingface":[["Agents Course Unit 1 (AI Agent Fundamentals)","ai"],["a smol course Unit 1 (Supervised Fine-tuning)","ai"],["a smol course Unit 3 (Preference Alignment)","business"],["a smol course Unit 4 (Vision Language Models)","ai"],["LLM Course Bab 3 (Fine-tuning LLMs)","ai"]],"freecodecamp":[["Scientific Computing with Python","programming"]]};
+
+var SELECTED=[
+ {y:2019,gold:false,t:{en:"Ijazah Tahfizh Al-Qur'an — Juz 30",id:"Ijazah Tahfizh Al-Qur'an Juz 30",ar:"إجازة تحفيظ القرآن — الجزء ٣٠"},o:{en:"SD Islam Abu Dzar",id:"SD Islam Abu Dzar",ar:"SD Islam Abu Dzar"}},
+ {y:2020,gold:false,t:{en:"Ijazah Tahfizh Al-Qur'an — Juz 29",id:"Ijazah Tahfizh Al-Qur'an Juz 29",ar:"إجازة تحفيظ القرآن — الجزء ٢٩"},o:{en:"SD Islam Abu Dzar",id:"SD Islam Abu Dzar",ar:"SD Islam Abu Dzar"}},
+ {y:2022,gold:false,t:{en:"Ijazah Tahfizh Al-Qur'an — Juz 28",id:"Ijazah Tahfizh Al-Qur'an Juz 28",ar:"إجازة تحفيظ القرآن — الجزء ٢٨"},o:{en:"SD Islam Abu Dzar",id:"SD Islam Abu Dzar",ar:"SD Islam Abu Dzar"}},
+ {y:2022,gold:false,t:{en:"Comprehensive Examination Certificate — Academic Distinction",id:"Sertifikat Ujian Komprehensif — Keistimewaan Akademik",ar:"شهادة الامتحان الشامل — بتفوق أكاديمي"},o:{en:"SD Islam Abu Dzar",id:"SD Islam Abu Dzar",ar:"SD Islam Abu Dzar"}},
+ {y:2023,gold:false,t:{en:"Syahadah Hafalan Al-Qur'an — 9 Juz",id:"Syahadah Hafalan Al-Qur'an 9 Juz",ar:"شهادة حفظ القرآن — ٩ أجزاء"},o:{en:"Ma'had Imam Asy-Syafi'i Al-Atsary",id:"Ma'had Imam Asy-Syafi'i Al-Atsary",ar:"Ma'had Imam Asy-Syafi'i Al-Atsary"}},
+ {y:2025,gold:false,t:{en:"Syahadah Tahfizh Al-Qur'an — 15 Juz",id:"Syahadah Tahfizh Al-Qur'an 15 Juz",ar:"شهادة تحفيظ القرآن — ١٥ جزءًا"},o:{en:"Ma'had Imam Asy-Syafi'i Al-Atsary",id:"Ma'had Imam Asy-Syafi'i Al-Atsary",ar:"Ma'had Imam Asy-Syafi'i Al-Atsary"}},
+ {y:2025,gold:false,t:{en:"Syahadah Matan Al-Arba'in An-Nawawiyyah (42 Hadits)",id:"Syahadah Matan Al-Arba'in An-Nawawiyyah (42 Hadits)",ar:"شهادة متن الأربعين النووية (٤٢ حديثًا)"},o:{en:"Ma'had Imam Asy-Syafi'i Al-Atsary",id:"Ma'had Imam Asy-Syafi'i Al-Atsary",ar:"Ma'had Imam Asy-Syafi'i Al-Atsary"}},
+ {y:2025,gold:true,t:{en:"1st Place — Musabaqah Fahmil Qur'an (MFQ)",id:"Juara 1 Musabaqah Fahmil Qur'an (MFQ)",ar:"المركز الأول — مسابقة فهم القرآن"},o:{en:"Kelurahan Bakti Jaya, Kecamatan Setu, Tangerang Selatan",id:"Kelurahan Bakti Jaya, Kecamatan Setu, Tangerang Selatan",ar:"Kelurahan Bakti Jaya, Kecamatan Setu, Tangerang Selatan"}},
+ {y:2025,gold:true,t:{en:"3rd Place — Musabaqah Fahmil Qur'an (MFQ)",id:"Juara 3 Musabaqah Fahmil Qur'an (MFQ)",ar:"المركز الثالث — مسابقة فهم القرآن"},o:{en:"Kecamatan Setu, Tangerang Selatan",id:"Kecamatan Setu, Tangerang Selatan",ar:"Kecamatan Setu, Tangerang Selatan"}},
+ {y:2026,gold:true,t:{en:"Gold Medal — Olimpiade PAI Syarif Hidayatullah 2026",id:"Gold Medal Olimpiade PAI Syarif Hidayatullah 2026",ar:"الميدالية الذهبية — أولمبياد التربية الإسلامية شريف هداية الله ٢٠٢٦"},o:{en:"Grand Finalist, Top 9 nationally — Grades XI & XII",id:"Grand Finalist, Top 9 Nasional — Kelas XI & XII",ar:"متأهل للنهائي الكبير، ضمن أفضل ٩ على مستوى الدولة — الصفان الحادي عشر والثاني عشر"}},
+ {y:2026,gold:true,t:{en:"5th Best — Musabaqah Nahwu Nasional IV 2026",id:"Terbaik 5 Musabaqah Nahwu Nasional IV 2026",ar:"الخامس الأفضل — مسابقة النحو الوطنية الرابعة ٢٠٢٦"},o:{en:"National competition — students and university students",id:"Tingkat nasional — pelajar dan mahasiswa",ar:"مسابقة وطنية — للطلاب وطلبة الجامعات"}},
+ {y:2026,gold:true,t:{en:"Top 20 — Olimpiade Nahwu Shorof 2026 Season 4, International Level",id:"20 Terbaik Olimpiade Nahwu Shorof 2026 Season 4 Tingkat Internasional",ar:"ضمن أفضل ٢٠ — أولمبياد النحو والصرف ٢٠٢٦ الموسم الرابع، المستوى الدولي"},o:{en:"Student category · 100/100, Mumtaz · Santri Pedia with Yayasan Sentral Akademi Utama · 27 December 2026",id:"Kategori Pelajar · Nilai 100/100, predikat Mumtaz · Santri Pedia bersama Yayasan Sentral Akademi Utama · 27 Desember 2026",ar:"فئة الطلاب · ١٠٠/١٠٠ بتقدير ممتاز · Santri Pedia مع Yayasan Sentral Akademi Utama · ٢٧ ديسمبر ٢٠٢٦"}}
+];
+var AWARDS=[
+ {y:2026,rank:"rank_intl",t:{en:"Top 20, <span class='serif-it'>internationally</span> — Olimpiade Nahwu Shorof 2026",id:"20 Terbaik <span class='serif-it'>tingkat internasional</span> — Olimpiade Nahwu Shorof 2026",ar:"ضمن أفضل ٢٠ <span class='serif-it'>دوليًا</span> — أولمبياد النحو والصرف ٢٠٢٦"},p:{en:"Season 4, student category. A perfect score of 100/100 with the predicate Mumtaz, awarded by Santri Pedia together with Yayasan Sentral Akademi Utama on 27 December 2026.",id:"Season 4, kategori Pelajar. Nilai sempurna 100/100 dengan predikat Mumtaz, dari Santri Pedia bersama Yayasan Sentral Akademi Utama, 27 Desember 2026.",ar:"الموسم الرابع، فئة الطلاب. درجة كاملة ١٠٠/١٠٠ بتقدير ممتاز، من Santri Pedia مع Yayasan Sentral Akademi Utama في ٢٧ ديسمبر ٢٠٢٦."}},
+ {y:2026,rank:"rank_national",t:{en:"Gold Medal — Olimpiade PAI Syarif Hidayatullah",id:"Gold Medal — Olimpiade PAI Syarif Hidayatullah",ar:"الميدالية الذهبية — أولمبياد التربية الإسلامية شريف هداية الله"},p:{en:"Grand Finalist and Top 9 nationally, competing in the Grades XI and XII category.",id:"Grand Finalist dan Top 9 Nasional, kategori kelas XI dan XII.",ar:"متأهل للنهائي الكبير وضمن أفضل ٩ على مستوى الدولة، في فئة الصفين الحادي عشر والثاني عشر."}},
+ {y:2026,rank:"rank_national",t:{en:"5th Best — Musabaqah Nahwu Nasional IV",id:"Terbaik 5 — Musabaqah Nahwu Nasional IV",ar:"الخامس الأفضل — مسابقة النحو الوطنية الرابعة"},p:{en:"A national Arabic grammar competition open to school students and university students.",id:"Musabaqah nahwu tingkat nasional untuk pelajar dan mahasiswa.",ar:"مسابقة وطنية في النحو للطلاب وطلبة الجامعات."}},
+ {y:2025,rank:"rank_district",t:{en:"1st Place — Musabaqah Fahmil Qur'an",id:"Juara 1 — Musabaqah Fahmil Qur'an",ar:"المركز الأول — مسابقة فهم القرآن"},p:{en:"Kelurahan Bakti Jaya level, Kecamatan Setu, Tangerang Selatan.",id:"Tingkat Kelurahan Bakti Jaya, Kecamatan Setu, Tangerang Selatan.",ar:"على مستوى Kelurahan Bakti Jaya، Kecamatan Setu، Tangerang Selatan."}},
+ {y:2025,rank:"rank_district",t:{en:"3rd Place — Musabaqah Fahmil Qur'an",id:"Juara 3 — Musabaqah Fahmil Qur'an",ar:"المركز الثالث — مسابقة فهم القرآن"},p:{en:"Kecamatan Setu level, Tangerang Selatan.",id:"Tingkat Kecamatan Setu, Tangerang Selatan.",ar:"على مستوى Kecamatan Setu، Tangerang Selatan."}}
+];
+
+/* ================= i18n ================= */
+var I18N={
+en:{title:"Abdulloh® — Certificate Archive",nav_summary:"Summary",nav_archive:"Archive",nav_selected:"Selected",nav_awards:"Awards",portfolio:"Portfolio",
+hero_kicker:"Certificate & Learning Credential Archive",hero_title:"Every certificate, <span class='serif-it'>kept in one archive.</span>",
+hero_who:"Abdulloh — Grade XI student at Ma'had Imam Asy-Syafi'i Al-Atsary, Tangerang Selatan.",
+hero_label:"certificates, ijazah & learning credentials",
+comp_cert:"certificates across eight platforms",comp_ijazah:"Sharh Mutun ijazah, all mumtaz",comp_google:"Google Skills badges",comp_ibm:"IBM SkillsBuild credentials",
+scroll:"Scroll to explore",
+summary_kicker:"By platform",summary_title:"Where the <span class='serif-it'>5,214</span> come from",
+summary_sub:"Each platform below can be opened in the catalogue. Badges and credentials are labelled as what they are, separate from certificates.",
+type_certificates:"certificates",type_certificate_one:"certificate",type_badges:"badges",type_credentials:"credentials",type_cert_ijazah:"certificates + ijazah",
+ms_note:"845 learning-path trophies listed in the catalogue · 3,519 module badges · Level 20",
+google_note:"163,499 points · badges, counted separately from certificates",
+cisco_note:"58 course titles listed, plus 3 Packet Tracer module certificates",
+hp_note:"38 of 38 courses completed, all at 100%",
+sharh_note:"16 certificates and 16 ijazah, all mumtaz",
+fcc_note:"Scientific Computing with Python · about 300 hours",
+archive_kicker:"The catalogue",archive_title:"Search the <span class='serif-it'>archive</span>",
+archive_sub:"1,389 certificate titles are listed exactly as issued. Microsoft Learn module badges and Google Skills badges are summarised as numbers in their platform views. Search by title, or narrow the catalogue by platform and field.",
+search_ph:"Search titles…",all:"All",platform_label:"Platform",field_label:"Field",filters:"Filters",prev_label:"Previous certificate",next_label:"Next certificate",search_label:"Search certificate titles",
+f_cloud:"Cloud",f_ai:"Artificial Intelligence",f_data:"Data",f_security:"Cybersecurity",f_network:"Networking",f_programming:"Programming",f_islamic:"Islamic Studies",f_business:"Business & Career",
+showing:function(a,b){return "Showing "+a+" of "+b+" titles";},
+results:function(n){return n+" titles";},
+show_more:"Show more titles",more_sub:function(n){return n+" more titles in this view";},
+no_results:"No titles match this search. Try a shorter word or clear the filters.",
+note_ms:"<b>Microsoft Learn, in full:</b> the 845 learning-path trophy titles are listed below. The 3,519 module badges are summarised here as a number, bringing Microsoft Learn to 4,364 certificates at Level 20.",
+note_google:"<b>Google Skills:</b> 287 badges with 163,499 points. These are badges rather than titled certificates, so they are summarised here and counted separately from the 4,869 certificates.",
+note_cisco:"<b>Cisco NetAcad:</b> 58 course and examination titles are listed below, together with 3 Packet Tracer module certificates — 61 certificates in total.",
+note_sharh:"<b>Sharh Mutun Thalib al-'Ilm:</b> each of the 16 matan below carries both a certificate and an ijazah, all with the predicate mumtaz.",
+selected_kicker:"2019 — 2026",selected_title:"Selected certificates <span class='serif-it'>& ijazah</span>",
+selected_sub:"Twelve certificates and ijazah from school and national and international competitions, kept separate from the 5,214 platform credentials above.",
+featured_kicker:"International achievement",featured_title:"Top 20 — Olimpiade Nahwu Shorof 2026 Season 4, International Level",
+featured_sub:"Student category, score 100/100 with the predicate Mumtaz. Santri Pedia together with Yayasan Sentral Akademi Utama, 27 December 2026.",
+featured_score:"Mumtaz",
+awards_kicker:"Honours",awards_title:"Awards <span class='serif-it'>& honours</span>",
+awards_sub:"Competition results from 2025 and 2026, from district level to an international olympiad.",
+rank_intl:"International",rank_national:"National",rank_district:"District",
+role_line:"At school, Abdulloh serves as <b>Secretary and Head of Public Relations & Multimedia</b> of the Organisasi Santri Imam Syafi'i (OSIS).",
+footer_kicker:"Abdulloh® — Certificate Archive",footer_motto:"Keep learning, <span class='serif-it'>keep exploring.</span>",
+footer_sub:"This archive grows as new courses, ijazah and competitions are completed. The main portfolio tells the wider story.",
+footer_meta:"5,214 certificates, ijazah & learning credentials · Selected certificates 2019–2026",
+back_portfolio:"Back to the main portfolio"},
+id:{title:"Abdulloh® — Arsip Sertifikat",nav_summary:"Ringkasan",nav_archive:"Arsip",nav_selected:"Pilihan",nav_awards:"Penghargaan",portfolio:"Portofolio",
+hero_kicker:"Arsip Sertifikat & Kredensial Belajar",hero_title:"Semua sertifikat, <span class='serif-it'>tersimpan dalam satu arsip.</span>",
+hero_who:"Abdulloh — pelajar kelas XI di Ma'had Imam Asy-Syafi'i Al-Atsary, Tangerang Selatan.",
+hero_label:"sertifikat, ijazah & kredensial belajar",
+comp_cert:"sertifikat dari delapan platform",comp_ijazah:"ijazah Sharh Mutun, semuanya mumtaz",comp_google:"lencana Google Skills",comp_ibm:"kredensial IBM SkillsBuild",
+scroll:"Gulir untuk menjelajah",
+summary_kicker:"Per platform",summary_title:"Dari mana angka <span class='serif-it'>5.214</span> berasal",
+summary_sub:"Setiap platform di bawah ini bisa dibuka di katalog. Lencana dan kredensial diberi label apa adanya, terpisah dari sertifikat.",
+type_certificates:"sertifikat",type_certificate_one:"sertifikat",type_badges:"lencana",type_credentials:"kredensial",type_cert_ijazah:"sertifikat + ijazah",
+ms_note:"845 trofi jalur belajar terdaftar di katalog · 3.519 lencana modul · Level 20",
+google_note:"163.499 poin · lencana, dihitung terpisah dari sertifikat",
+cisco_note:"58 judul kursus terdaftar, ditambah 3 sertifikat modul Packet Tracer",
+hp_note:"38 dari 38 kursus tuntas, semuanya 100%",
+sharh_note:"16 sertifikat dan 16 ijazah, semuanya mumtaz",
+fcc_note:"Scientific Computing with Python · sekitar 300 jam",
+archive_kicker:"Katalog",archive_title:"Cari di dalam <span class='serif-it'>arsip</span>",
+archive_sub:"Sebanyak 1.389 judul sertifikat ditampilkan persis seperti diterbitkan. Lencana modul Microsoft Learn dan lencana Google Skills diringkas sebagai angka pada tampilan platformnya. Cari berdasarkan judul, atau persempit katalog menurut platform dan bidang.",
+search_ph:"Cari judul…",all:"Semua",platform_label:"Platform",field_label:"Bidang",filters:"Filter",prev_label:"Sertifikat sebelumnya",next_label:"Sertifikat berikutnya",search_label:"Cari judul sertifikat",
+f_cloud:"Komputasi Awan",f_ai:"Kecerdasan Buatan",f_data:"Data",f_security:"Keamanan Siber",f_network:"Jaringan",f_programming:"Pemrograman",f_islamic:"Keislaman",f_business:"Bisnis & Karier",
+showing:function(a,b){return "Menampilkan "+a+" dari "+b+" judul";},
+results:function(n){return n+" judul";},
+show_more:"Tampilkan judul berikutnya",more_sub:function(n){return n+" judul lagi dalam tampilan ini";},
+no_results:"Tidak ada judul yang cocok. Coba kata yang lebih pendek atau kosongkan filter.",
+note_ms:"<b>Microsoft Learn secara utuh:</b> 845 judul trofi jalur belajar terdaftar di bawah ini. Sebanyak 3.519 lencana modul diringkas di sini sebagai angka, sehingga Microsoft Learn berjumlah 4.364 sertifikat pada Level 20.",
+note_google:"<b>Google Skills:</b> 287 lencana dengan 163.499 poin. Ini adalah lencana, bukan sertifikat berjudul, sehingga diringkas di sini dan dihitung terpisah dari 4.869 sertifikat.",
+note_cisco:"<b>Cisco NetAcad:</b> 58 judul kursus dan ujian terdaftar di bawah ini, bersama 3 sertifikat modul Packet Tracer — total 61 sertifikat.",
+note_sharh:"<b>Sharh Mutun Thalib al-'Ilm:</b> setiap dari 16 matan di bawah ini memiliki sertifikat dan ijazah, semuanya dengan predikat mumtaz.",
+selected_kicker:"2019 — 2026",selected_title:"Sertifikat & ijazah <span class='serif-it'>pilihan</span>",
+selected_sub:"Dua belas sertifikat dan ijazah dari sekolah serta kompetisi tingkat nasional dan internasional, terpisah dari 5.214 kredensial platform di atas.",
+featured_kicker:"Prestasi internasional",featured_title:"20 Terbaik — Olimpiade Nahwu Shorof 2026 Season 4 Tingkat Internasional",
+featured_sub:"Kategori Pelajar, nilai 100/100 dengan predikat Mumtaz. Santri Pedia bersama Yayasan Sentral Akademi Utama, 27 Desember 2026.",
+featured_score:"Mumtaz",
+awards_kicker:"Penghargaan",awards_title:"Penghargaan <span class='serif-it'>& prestasi</span>",
+awards_sub:"Hasil kompetisi tahun 2025 dan 2026, dari tingkat kecamatan hingga olimpiade internasional.",
+rank_intl:"Internasional",rank_national:"Nasional",rank_district:"Kecamatan/Kelurahan",
+role_line:"Di sekolah, Abdulloh menjabat sebagai <b>Sekretaris sekaligus Ketua Bidang Kehumasan dan Multimedia</b> Organisasi Santri Imam Syafi'i (OSIS).",
+footer_kicker:"Abdulloh® — Arsip Sertifikat",footer_motto:"Terus belajar, <span class='serif-it'>terus menjelajah.</span>",
+footer_sub:"Arsip ini bertambah seiring kursus, ijazah, dan kompetisi baru yang diselesaikan. Portofolio utama menceritakan kisah yang lebih luas.",
+footer_meta:"5.214 sertifikat, ijazah & kredensial belajar · Sertifikat pilihan 2019–2026",
+back_portfolio:"Kembali ke portofolio utama"},
+ar:{title:"عبد الله — أرشيف الشهادات",nav_summary:"الملخص",nav_archive:"الأرشيف",nav_selected:"المختارة",nav_awards:"الجوائز",portfolio:"ملف الأعمال",
+hero_kicker:"أرشيف الشهادات واعتمادات التعلم",hero_title:"كل الشهادات، <span class='serif-it'>محفوظة في أرشيف واحد.</span>",
+hero_who:"عبد الله — طالب في الصف الحادي عشر في معهد الإمام الشافعي الأثري، تانغيرانغ سيلاتان.",
+hero_label:"شهادة وإجازة واعتماد تعلّم",
+comp_cert:"شهادة من ثماني منصات",comp_ijazah:"إجازة من شرح المتون، كلها ممتاز",comp_google:"شارة من Google Skills",comp_ibm:"اعتماد من IBM SkillsBuild",
+scroll:"مرّر للاستكشاف",
+summary_kicker:"حسب المنصة",summary_title:"من أين جاء عدد <span class='serif-it'>٥٬٢١٤</span>",
+summary_sub:"يمكن فتح كل منصة أدناه في الفهرس. الشارات والاعتمادات موسومة كما هي، منفصلة عن الشهادات.",
+type_certificates:"شهادة",type_certificate_one:"شهادة",type_badges:"شارة",type_credentials:"اعتماد",type_cert_ijazah:"شهادة + إجازة",
+ms_note:"٨٤٥ كأس مسار تعليمي مدرج في الفهرس · ٣٬٥١٩ شارة وحدة · المستوى ٢٠",
+google_note:"١٦٣٬٤٩٩ نقطة · شارات تُحسب منفصلة عن الشهادات",
+cisco_note:"٥٨ عنوان دورة مدرج، إضافة إلى ٣ شهادات وحدات Packet Tracer",
+hp_note:"أُكملت ٣٨ من ٣٨ دورة، كلها بنسبة ١٠٠٪",
+sharh_note:"١٦ شهادة و١٦ إجازة، كلها ممتاز",
+fcc_note:"Scientific Computing with Python · نحو ٣٠٠ ساعة",
+archive_kicker:"الفهرس",archive_title:"ابحث في <span class='serif-it'>الأرشيف</span>",
+archive_sub:"١٬٣٨٩ عنوان شهادة مدرج كما صدر تمامًا. شارات وحدات Microsoft Learn وشارات Google Skills ملخصة كأعداد في عرض منصتيهما. ابحث بالعنوان، أو ضيّق الفهرس حسب المنصة والمجال.",
+search_ph:"ابحث عن عنوان…",all:"الكل",platform_label:"المنصة",field_label:"المجال",filters:"المرشحات",prev_label:"الشهادة السابقة",next_label:"الشهادة التالية",search_label:"ابحث عن عناوين الشهادات",
+f_cloud:"الحوسبة السحابية",f_ai:"الذكاء الاصطناعي",f_data:"البيانات",f_security:"الأمن السيبراني",f_network:"الشبكات",f_programming:"البرمجة",f_islamic:"الدراسات الإسلامية",f_business:"الأعمال والمهنة",
+showing:function(a,b){return "عرض "+a+" من "+b+" عنوانًا";},
+results:function(n){return n+" عنوانًا";},
+show_more:"عرض المزيد من العناوين",more_sub:function(n){return n+" عنوانًا آخر في هذا العرض";},
+no_results:"لا توجد عناوين مطابقة. جرّب كلمة أقصر أو امسح المرشحات.",
+note_ms:"<b>Microsoft Learn كاملة:</b> عناوين كؤوس المسارات التعليمية الـ٨٤٥ مدرجة أدناه. وشارات الوحدات الـ٣٬٥١٩ ملخصة هنا كعدد، فيبلغ مجموع Microsoft Learn ٤٬٣٦٤ شهادة في المستوى ٢٠.",
+note_google:"<b>Google Skills:</b> ٢٨٧ شارة بمجموع ١٦٣٬٤٩٩ نقطة. هذه شارات لا شهادات ذات عناوين، لذا لُخّصت هنا وتُحسب منفصلة عن الشهادات الـ٤٬٨٦٩.",
+note_cisco:"<b>Cisco NetAcad:</b> ٥٨ عنوان دورة واختبار مدرج أدناه، مع ٣ شهادات وحدات Packet Tracer — المجموع ٦١ شهادة.",
+note_sharh:"<b>شرح متون طالب العلم:</b> لكل متن من المتون الستة عشر أدناه شهادة وإجازة، كلها بتقدير ممتاز.",
+selected_kicker:"٢٠١٩ — ٢٠٢٦",selected_title:"شهادات وإجازات <span class='serif-it'>مختارة</span>",
+selected_sub:"اثنتا عشرة شهادة وإجازة من المدرسة ومن مسابقات وطنية ودولية، منفصلة عن اعتمادات المنصات الـ٥٬٢١٤ أعلاه.",
+featured_kicker:"إنجاز دولي",featured_title:"ضمن أفضل ٢٠ — أولمبياد النحو والصرف ٢٠٢٦ الموسم الرابع، المستوى الدولي",
+featured_sub:"فئة الطلاب، درجة ١٠٠/١٠٠ بتقدير ممتاز. ⁦Santri Pedia⁩ مع ⁦Yayasan Sentral Akademi Utama⁩، ٢٧ ديسمبر ٢٠٢٦.",
+featured_score:"ممتاز",
+awards_kicker:"التكريمات",awards_title:"الجوائز <span class='serif-it'>والتكريمات</span>",
+awards_sub:"نتائج مسابقات عامي ٢٠٢٥ و٢٠٢٦، من مستوى الحي إلى أولمبياد دولي.",
+rank_intl:"دولي",rank_national:"وطني",rank_district:"محلي",
+role_line:"في المدرسة، يشغل عبد الله منصب <b>الأمين ورئيس قسم العلاقات العامة والوسائط</b> في منظمة طلاب الإمام الشافعي (OSIS).",
+footer_kicker:"عبد الله — أرشيف الشهادات",footer_motto:"واصل التعلم، <span class='serif-it'>واصل الاستكشاف.</span>",
+footer_sub:"ينمو هذا الأرشيف مع إكمال دورات وإجازات ومسابقات جديدة. وملف الأعمال الرئيسي يروي القصة الأوسع.",
+footer_meta:"٥٬٢١٤ شهادة وإجازة واعتماد تعلّم · شهادات مختارة ٢٠١٩–٢٠٢٦",
+back_portfolio:"العودة إلى ملف الأعمال الرئيسي"}
+};
+
+/* ================= state & helpers ================= */
+var lang="en";
+try{var saved=localStorage.getItem("cert-archive-lang");if(saved&&I18N[saved])lang=saved;}catch(e){}
+var state={platform:"all",field:"all",query:"",shown:30};
+var reduced=window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+function t(k){return I18N[lang][k]||I18N.en[k]||k;}
+var AR_DIGITS="٠١٢٣٤٥٦٧٨٩";
+function fmt(n){
+  var s=String(Math.round(n));
+  if(lang==="en")return s.replace(/\B(?=(\d{3})+(?!\d))/g,",");
+  if(lang==="id")return s.replace(/\B(?=(\d{3})+(?!\d))/g,".");
+  return s.replace(/\B(?=(\d{3})+(?!\d))/g,"٬").replace(/\d/g,function(d){return AR_DIGITS[+d];});
+}
+function fmtYear(y){var s=String(y);return lang==="ar"?s.replace(/\d/g,function(d){return AR_DIGITS[+d];}):s;}
+function esc(s){return s.replace(/&/g,"&amp;").replace(/</g,"&lt;").replace(/>/g,"&gt;").replace(/"/g,"&quot;");}
+var platById={};PLATFORMS.forEach(function(p){platById[p.id]=p;});
+var ALL=[];
+Object.keys(TITLES).forEach(function(pid){
+  TITLES[pid].forEach(function(pair){ALL.push({t:pair[0],f:pair[1],p:pid});});
+});
+/* catalogue order: biggest platform first */
+var order={microsoft:0,aws:1,cisco:2,ibm:3,hp:4,kaggle:5,sharh:6,huggingface:7,freecodecamp:8};
+ALL.sort(function(a,b){return order[a.p]-order[b.p];});
+
+/* ================= renderers ================= */
+function renderMarquee(){
+  var items=PLATFORMS.map(function(p){return "<span><b>"+esc(p.name)+"</b> · "+fmt(p.count)+"</span>";}).join("");
+  document.getElementById("marquee").innerHTML=items+items;
+}
+function renderPlatforms(){
+  var max=Math.sqrt(4364);
+  document.getElementById("platList").innerHTML=PLATFORMS.map(function(p){
+    var w=Math.max(2.2,Math.sqrt(p.count)/max*100);
+    var count=p.display?fmt(16)+" + "+fmt(16):fmt(p.count);
+    return "<button type='button' class='plat' data-plat='"+p.id+"'>"+
+      "<span><span class='plat-name'><span class='pdot' style='background:"+p.color+"'></span>"+esc(p.name)+"</span>"+
+      (p.note?"<span class='plat-note'>"+esc(t(p.note))+"</span>":"")+"</span>"+
+      "<span class='bar'><i style='width:"+w+"%;background:"+p.color+"'></i></span>"+
+      "<span class='plat-count'><b>"+count+"</b><span>"+esc(t(p.count===1?"type_certificate_one":"type_"+p.type))+"</span></span></button>";
+  }).join("");
+  document.querySelectorAll(".plat").forEach(function(el){
+    el.addEventListener("click",function(){
+      setPlatform(el.getAttribute("data-plat"));
+      var fb=document.querySelector(".filterbar");
+      var y=fb.getBoundingClientRect().top+window.scrollY-
+        parseInt(getComputedStyle(document.documentElement).getPropertyValue("--header-h"),10)-2;
+      window.scrollTo({top:y,behavior:reduced?"auto":"smooth"});
+    });
+  });
+}
+function renderChips(){
+  var pc="<span class='chips-label'>"+esc(t("platform_label"))+"</span>"+
+    "<button type='button' class='chip' data-plat='all' aria-pressed='"+(state.platform==="all")+"'>"+esc(t("all"))+"<span class='n'>"+fmt(ALL.length)+"</span></button>"+
+    PLATFORMS.map(function(p){
+      var n=(TITLES[p.id]||[]).length;
+      return "<button type='button' class='chip' data-plat='"+p.id+"' aria-pressed='"+(state.platform===p.id)+"'>"+
+        "<span class='pdot' style='background:"+p.color+"'></span>"+esc(p.name)+
+        "<span class='n'>"+(n?fmt(n):fmt(p.count)+" "+esc(t("type_badges")))+"</span></button>";
+    }).join("");
+  document.getElementById("platChips").innerHTML=pc;
+  var fc="<span class='chips-label'>"+esc(t("field_label"))+"</span>"+
+    "<button type='button' class='chip field' data-field='all' aria-pressed='"+(state.field==="all")+"'>"+esc(t("all"))+"</button>"+
+    FIELDS.map(function(f){
+      return "<button type='button' class='chip field' data-field='"+f+"' aria-pressed='"+(state.field===f)+"'>"+esc(t("f_"+f))+"</button>";
+    }).join("");
+  document.getElementById("fieldChips").innerHTML=fc;
+  document.querySelectorAll("#platChips .chip").forEach(function(c){
+    c.addEventListener("click",function(){setPlatform(c.getAttribute("data-plat"));closeFilterPanel();});
+  });
+  document.querySelectorAll("#fieldChips .chip").forEach(function(c){
+    c.addEventListener("click",function(){state.field=c.getAttribute("data-field");state.shown=30;refreshChips();renderCatalog();closeFilterPanel();});
+  });
+  refreshChips();
+}
+function refreshChips(){
+  document.querySelectorAll("#platChips .chip").forEach(function(c){
+    c.setAttribute("aria-pressed",String(c.getAttribute("data-plat")===state.platform));
+  });
+  document.querySelectorAll("#fieldChips .chip").forEach(function(c){
+    c.setAttribute("aria-pressed",String(c.getAttribute("data-field")===state.field));
+  });
+  var toggle=document.getElementById("filterToggle");
+  if(toggle)toggle.classList.toggle("has-active",state.platform!=="all"||state.field!=="all");
+}
+function setPlatform(pid){state.platform=pid;state.shown=30;refreshChips();renderCatalog();}
+function filtered(){
+  var q=state.query.trim().toLowerCase();
+  return ALL.filter(function(r){
+    if(state.platform!=="all"&&r.p!==state.platform)return false;
+    if(state.field!=="all"&&r.f!==state.field)return false;
+    if(q&&(r.t+" "+platById[r.p].name).toLowerCase().indexOf(q)===-1)return false;
+    return true;
+  });
+}
+function renderCatalog(){
+  var rows=filtered();
+  var noteKey={microsoft:"note_ms",google:"note_google",cisco:"note_cisco",sharh:"note_sharh"}[state.platform];
+  document.getElementById("catNote").innerHTML=
+    (noteKey&&!state.query)?"<div class='cat-note'>"+t(noteKey)+"</div>":"";
+  var googleSummary=state.platform==="google"&&!state.query.trim()&&state.field==="all";
+  var slice=rows.slice(0,state.shown);
+  var html=slice.map(function(r,i){
+    var p=platById[r.p];
+    return "<div class='row'><span class='idx'>"+fmt(i+1)+"</span>"+
+      "<span class='ttl' dir='auto'>"+esc(r.t)+"</span>"+
+      "<span class='meta'><span class='pf'><span class='pdot' style='background:"+p.color+"'></span>"+esc(p.name)+"</span>"+
+      "<span class='fd'>"+esc(t("f_"+r.f))+"</span></span></div>";
+  }).join("");
+  if(!rows.length&&!googleSummary)html="<p class='empty'>"+esc(t("no_results"))+"</p>";
+  document.getElementById("catalog").innerHTML=html;
+  document.getElementById("resultCount").textContent=
+    googleSummary?fmt(287)+" "+t("type_badges"):t("results")(fmt(rows.length));
+  var parts=[];
+  if(state.platform!=="all")parts.push(platById[state.platform].name);
+  if(state.field!=="all")parts.push(t("f_"+state.field));
+  document.getElementById("activeSummary").textContent=parts.join(" · ");
+  var more=document.getElementById("moreWrap");
+  if(rows.length>state.shown){
+    more.hidden=false;
+    document.getElementById("moreBtn").textContent=t("show_more");
+    document.getElementById("moreSub").textContent=
+      t("showing")(fmt(slice.length),fmt(rows.length))+" · "+t("more_sub")(fmt(rows.length-state.shown));
+  }else more.hidden=true;
+}
+var sealSvg="<svg width='20' height='20' viewBox='0 0 24 24' fill='none' stroke='currentColor' stroke-width='1.8' stroke-linecap='round' stroke-linejoin='round' aria-hidden='true'><circle cx='12' cy='9' r='6'/><path d='m8.5 14-2 7 5.5-3 5.5 3-2-7'/></svg>";
+function renderShelf(){
+  var keep=shelfIndex;
+  document.getElementById("shelfTrack").innerHTML=SELECTED.map(function(c,i){
+    return "<article class='cert"+(c.gold?" gold":"")+"' dir='"+(lang==="ar"?"rtl":"ltr")+"'>"+
+      "<span class='yr'>"+fmtYear(c.y)+"</span><span class='seal'>"+sealSvg+"</span>"+
+      "<h3>"+esc(c.t[lang])+"</h3>"+
+      "<p class='org'><bdi>"+esc(c.o[lang])+"</bdi></p>"+
+      "<span class='no'>"+fmt(i+1)+" / "+fmt(SELECTED.length)+"</span></article>";
+  }).join("");
+  requestAnimationFrame(function(){goShelf(keep,true);});
+}
+function renderAwards(){
+  document.getElementById("awardList").innerHTML=AWARDS.map(function(a){
+    return "<article class='award'><span class='yr'>"+fmtYear(a.y)+"</span>"+
+      "<div><h3>"+a.t[lang]+"</h3><p>"+esc(a.p[lang])+"</p></div>"+
+      "<span class='rank'>"+esc(t(a.rank))+"</span></article>";
+  }).join("");
+}
+/* shelf curve + position */
+var shelf=document.getElementById("shelf"),shelfTick=false,shelfIndex=0;
+function shelfTarget(card){
+  return card.offsetLeft-(shelf.clientWidth-card.offsetWidth)/2;
+}
+function goShelf(i,instant){
+  var cards=shelf.querySelectorAll(".cert");
+  if(!cards.length)return;
+  shelfIndex=Math.max(0,Math.min(cards.length-1,i));
+  shelf.scrollTo({left:shelfTarget(cards[shelfIndex]),
+    behavior:(instant||reduced)?"auto":"smooth"});
+  updateShelf();
+}
+function updateShelf(){
+  var cards=shelf.querySelectorAll(".cert");
+  if(!cards.length)return;
+  var mid=shelf.scrollLeft+shelf.clientWidth/2,best=0,bestD=1e9;
+  cards.forEach(function(card,i){
+    var c=card.offsetLeft+card.offsetWidth/2,d=(c-mid)/card.offsetWidth;
+    if(!reduced)card.style.transform=
+      "rotateY("+Math.max(-16,Math.min(16,-d*13))+"deg) translateY("+(Math.min(10,Math.abs(d)*6))+"px)";
+    if(Math.abs(c-mid)<bestD){bestD=Math.abs(c-mid);best=i;}
+  });
+  shelfIndex=best;
+  document.getElementById("shelfPos").textContent=fmt(best+1)+" / "+fmt(cards.length);
+  document.getElementById("shelfPrev").disabled=best===0;
+  document.getElementById("shelfNext").disabled=best===cards.length-1;
+}
+shelf.addEventListener("scroll",function(){
+  if(!shelfTick){shelfTick=true;requestAnimationFrame(function(){updateShelf();shelfTick=false;});}
+},{passive:true});
+document.getElementById("shelfPrev").addEventListener("click",function(){goShelf(shelfIndex-1);});
+document.getElementById("shelfNext").addEventListener("click",function(){goShelf(shelfIndex+1);});
+var resizeTimer=null;
+window.addEventListener("resize",function(){
+  clearTimeout(resizeTimer);
+  resizeTimer=setTimeout(function(){goShelf(shelfIndex,true);},120);
+});
+
+/* count-up */
+var counted=false,countRaf=null;
+function countUp(){
+  var el=document.getElementById("bignum");
+  if(reduced||counted){el.textContent=fmt(5214);counted=true;return;}
+  counted=true;
+  el.textContent=fmt(0);
+  var start=null,dur=1700;
+  function step(ts){
+    if(!start)start=ts;
+    var p=Math.min(1,(ts-start)/dur),e=1-Math.pow(1-p,4);
+    el.textContent=fmt(5214*e);
+    if(p<1)countRaf=requestAnimationFrame(step);
+    else{el.textContent=fmt(5214);countRaf=null;}
+  }
+  countRaf=requestAnimationFrame(step);
+}
+
+/* language */
+function applyLang(next){
+  lang=next;
+  try{localStorage.setItem("cert-archive-lang",lang);}catch(e){}
+  document.documentElement.lang=lang;
+  document.documentElement.dir=lang==="ar"?"rtl":"ltr";
+  document.title=t("title");
+  document.querySelectorAll("[data-i18n]").forEach(function(el){el.textContent=t(el.getAttribute("data-i18n"));});
+  document.querySelectorAll("[data-i18n-html]").forEach(function(el){el.innerHTML=t(el.getAttribute("data-i18n-html"));});
+  document.querySelectorAll("[data-i18n-ph]").forEach(function(el){el.placeholder=t(el.getAttribute("data-i18n-ph"));});
+  document.querySelectorAll("[data-num]").forEach(function(el){el.textContent=fmt(+el.getAttribute("data-num"));});
+  document.querySelectorAll(".lang button").forEach(function(b){
+    b.setAttribute("aria-pressed",String(b.getAttribute("data-lang")===lang));
+  });
+  document.getElementById("search").setAttribute("aria-label",t("search_label"));
+  document.getElementById("shelfPrev").setAttribute("aria-label",t("prev_label"));
+  document.getElementById("shelfNext").setAttribute("aria-label",t("next_label"));
+  document.getElementById("platChips").setAttribute("aria-label",t("platform_label"));
+  document.getElementById("fieldChips").setAttribute("aria-label",t("field_label"));
+  renderMarquee();renderPlatforms();renderChips();renderCatalog();renderShelf();renderAwards();
+  if(typeof positionFilterPanel==="function")positionFilterPanel();
+  if(countRaf){cancelAnimationFrame(countRaf);countRaf=null;}
+  if(counted)document.getElementById("bignum").textContent=fmt(5214);
+}
+document.querySelectorAll(".lang button").forEach(function(b){
+  b.addEventListener("click",function(){applyLang(b.getAttribute("data-lang"));});
+});
+var searchTimer=null;
+document.getElementById("search").addEventListener("input",function(e){
+  clearTimeout(searchTimer);
+  searchTimer=setTimeout(function(){state.query=e.target.value;state.shown=30;renderCatalog();},90);
+});
+document.getElementById("moreBtn").addEventListener("click",function(){
+  state.shown+=30;renderCatalog();
+});
+/* mobile filter panel: overlay anchored under the search row, with its own
+   scroll area sized to the viewport space actually below the row, so the
+   last filter is reachable from any scroll position (not only once the row
+   has stuck under the header). */
+var filterBarEl=document.querySelector(".filterbar");
+var chipPanelEl=document.getElementById("chipPanel");
+var filterToggleEl=document.getElementById("filterToggle");
+var panelMq=window.matchMedia("(max-width:900px)");
+/* Mobile only: choosing a chip, tapping outside, or pressing Escape closes
+   the overlay so the filtered results are visible right away. On desktop
+   the panel is part of the page flow and stays put. */
+function closeFilterPanel(){
+  if(!panelMq.matches||!chipPanelEl.classList.contains("open"))return;
+  chipPanelEl.classList.remove("open");
+  filterToggleEl.setAttribute("aria-expanded","false");
+  chipPanelEl.style.removeProperty("--panel-top");
+  chipPanelEl.style.removeProperty("--panel-max");
+}
+document.addEventListener("click",function(e){
+  if(!chipPanelEl.classList.contains("open"))return;
+  if(chipPanelEl.contains(e.target)||filterToggleEl.contains(e.target))return;
+  closeFilterPanel();
+});
+document.addEventListener("keydown",function(e){
+  if(e.key==="Escape"&&chipPanelEl.classList.contains("open")){
+    closeFilterPanel();
+    filterToggleEl.focus();
+  }
+});
+function panelViewportH(){
+  return (window.visualViewport&&window.visualViewport.height)||window.innerHeight;
+}
+function positionFilterPanel(){
+  if(!chipPanelEl.classList.contains("open")||!panelMq.matches)return;
+  var headerH=parseInt(getComputedStyle(document.documentElement)
+    .getPropertyValue("--header-h"),10)||58;
+  var rect=filterBarEl.getBoundingClientRect();
+  var vh=panelViewportH();
+  /* Clamp both edges inside the viewport: even if the search row is
+     scrolled below the fold while the panel is open, the panel top never
+     passes vh-180 and its bottom (top+maxH) never passes the viewport. */
+  var top=Math.min(Math.max(headerH,Math.round(rect.bottom)),
+    Math.max(headerH,Math.round(vh-180)));
+  var maxH=Math.max(120,Math.round(vh-top));
+  chipPanelEl.style.setProperty("--panel-top",top+"px");
+  chipPanelEl.style.setProperty("--panel-max",maxH+"px");
+}
+var panelTick=false;
+function queuePositionFilterPanel(){
+  if(panelTick)return;
+  panelTick=true;
+  requestAnimationFrame(function(){panelTick=false;positionFilterPanel();});
+}
+filterToggleEl.addEventListener("click",function(){
+  var open=chipPanelEl.classList.toggle("open");
+  this.setAttribute("aria-expanded",String(open));
+  if(!open){
+    chipPanelEl.style.removeProperty("--panel-top");
+    chipPanelEl.style.removeProperty("--panel-max");
+    return;
+  }
+  chipPanelEl.scrollTop=0;
+  positionFilterPanel();
+  /* If the search row sits so low that only a sliver of panel would fit
+     below it, nudge the page up just enough to give the panel a usable
+     height (never past the row's sticky spot under the header). The panel
+     follows the row while the page moves, via the scroll listener below. */
+  var rect=filterBarEl.getBoundingClientRect();
+  var headerH=parseInt(getComputedStyle(document.documentElement)
+    .getPropertyValue("--header-h"),10)||58;
+  var want=Math.min(260,Math.round(panelViewportH()*0.55));
+  var available=panelViewportH()-rect.bottom;
+  var room=Math.max(0,rect.top-headerH);
+  if(available<want&&room>0){
+    window.scrollBy({top:Math.min(want-available,room),
+      behavior:reduced?"auto":"smooth"});
+  }
+});
+window.addEventListener("scroll",queuePositionFilterPanel,{passive:true});
+window.addEventListener("resize",queuePositionFilterPanel);
+if(window.visualViewport)
+  window.visualViewport.addEventListener("resize",queuePositionFilterPanel);
+if(panelMq.addEventListener)panelMq.addEventListener("change",function(){
+  if(panelMq.matches)positionFilterPanel();
+  else{
+    chipPanelEl.style.removeProperty("--panel-top");
+    chipPanelEl.style.removeProperty("--panel-max");
+  }
+});
+
+applyLang(lang);
+countUp();
+requestAnimationFrame(function(){goShelf(0,true);});
+</script>
+</body>
+</html>
