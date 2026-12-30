@@ -1056,6 +1056,21 @@
   @media(max-width:640px){.cert-separate{border-radius:20px}}
   .cert-head .note{color:var(--ink2);font-size:15px;line-height:1.65;max-width:340px}
   .cert-head .note b{color:var(--ink)}
+  .cert-archive-cta{display:flex;justify-content:center;margin-top:clamp(34px,5vh,52px)}
+  .cert-archive-btn{display:inline-flex;align-items:center;justify-content:center;gap:12px;
+    width:min(560px,100%);min-height:58px;padding:16px 28px;border-radius:999px;
+    background:var(--dark);color:#fff;text-decoration:none;text-align:center;
+    font-size:clamp(15px,1.6vw,17px);font-weight:700;letter-spacing:-.01em;line-height:1.35;
+    transition:transform .45s var(--ease),background .35s,box-shadow .45s var(--ease)}
+  .cert-archive-btn i{flex:none;width:8px;height:8px;border-radius:50%;background:var(--mint)}
+  .cert-archive-btn .arr{flex:none;font-size:1.05em;line-height:1;transition:transform .45s var(--ease)}
+  @media(hover:hover) and (pointer:fine){
+    .cert-archive-btn:hover{transform:translateY(-3px);background:#151515;box-shadow:0 18px 36px rgba(6,6,6,.18)}
+    .cert-archive-btn:hover .arr{transform:translate(3px,-3px)}
+    html[dir="rtl"] .cert-archive-btn:hover .arr{transform:translate(-3px,-3px)}
+  }
+  .cert-archive-btn:focus-visible{outline:3px solid var(--mint);outline-offset:3px}
+  @media(max-width:560px){.cert-archive-btn{padding:15px 20px;gap:10px}}
   .cert-list{list-style:none;border-top:1px solid var(--ink)}
   .cert-row{display:grid;grid-template-columns:72px 1fr auto;align-items:baseline;
     gap:6px clamp(18px,3vw,44px);padding:17px 6px;border-bottom:1px solid var(--line);
@@ -2206,6 +2221,10 @@
       <span class="cert-from">Santri Pedia · Yayasan Sentral Akademi Utama</span>
     </li>
   </ul>
+
+  <div class="cert-archive-cta rv">
+    <a class="cert-archive-btn" href="https://abdullohdullz1.github.io/sertifikat/"><i aria-hidden="true"></i> <span>Jelajahi Arsip Sertifikat Lengkap</span> <span class="arr" aria-hidden="true">↗</span></a>
+  </div>
 </section>
 
 <!-- ================= ISLAMIC STUDIES ================= -->
@@ -3291,6 +3310,9 @@
        "إضافة إلى <b>٢٨٧ شارة من Google Skills</b> و<b>٤٢ اعتمادًا من IBM SkillsBuild</b>."],
     "Sertifikat & ijazah pilihan":
       ["Selected certificates &amp; <span class=\"serif\">ijazah</span>", "شهادات وإجازات <span class=\"serif\">مختارة</span>"],
+    "Jelajahi Arsip Sertifikat Lengkap ↗":
+      ["<i aria-hidden=\"true\"></i><span>Explore the Full Certificate Archive</span><span class=\"arr\" aria-hidden=\"true\">↗</span>",
+       "<i aria-hidden=\"true\"></i><span>استكشف أرشيف الشهادات الكامل</span><span class=\"arr\" aria-hidden=\"true\">↖</span>"],
     "Perjalanan hafalan, prestasi sekolah, nasional, dan internasional, 2019–2026.":
       ["A journey of memorization, school, national, and international achievements, <b>2019–2026</b>.",
        "رحلة من الحفظ والإنجازات المدرسية والوطنية والدولية، <b>٢٠١٩–٢٠٢٦</b>."],
