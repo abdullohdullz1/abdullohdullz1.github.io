@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8" />
 <meta name="referrer" content="strict-origin-when-cross-origin" />
-<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self' 'unsafe-inline'; script-src-attr 'none'; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' data:; connect-src 'none'; media-src 'none'; worker-src 'none'; frame-src 'none'; object-src 'none'; base-uri 'none'; form-action 'none'; manifest-src 'none'; upgrade-insecure-requests" />
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self' 'unsafe-inline' https://gc.zgo.at; script-src-attr 'none'; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' data: https://abdulloh.goatcounter.com; connect-src https://abdulloh.goatcounter.com; media-src 'none'; worker-src 'none'; frame-src 'none'; object-src 'none'; base-uri 'none'; form-action 'none'; manifest-src 'none'; upgrade-insecure-requests" />
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
 <meta name="color-scheme" content="light" />
 <meta name="description" content="Abdulloh — Archive of 5,214 certificates, ijazah and learning credentials, with selected certificates and awards from 2019 to 2026." />
@@ -21,7 +21,7 @@
 
 <link rel="preconnect" href="https://fonts.googleapis.com" />
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=Instrument+Serif:ital@0;1&family=IBM+Plex+Mono:wght@400;500&family=Amiri:ital,wght@0,400;0,700;1,400&family=IBM+Plex+Sans+Arabic:wght@400;500;600;700&display=swap" rel="stylesheet" />
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=Instrument+Serif:ital@0;1&family=IBM+Plex+Mono:wght@400;500&family=Amiri:ital,wght@0,400;0,700;1,400&family=IBM+Plex+Sans+Arabic:wght@400;500;600;700&family=Vazirmatn:wght@400;500;600;700;800&family=Aref+Ruqaa:wght@400;700&display=swap" rel="stylesheet" />
 <style>
 :root{
   --cream:#f6f1e7; --cream2:#efe7d7; --paper:#fffdf7; --ink:#141310; --ink2:#5c574c;
@@ -333,6 +333,13 @@ footer .fsub{color:#b9b4a4;font-size:15px;line-height:1.7;max-width:560px;margin
   .cert{transform:none!important}
 }
 .pdf-link{text-decoration:none;color:inherit;cursor:pointer}.pdf-link:hover{text-decoration:underline;text-underline-offset:3px}.pdf-badge{display:inline-block;margin-inline-start:.5em;padding:.08em .45em;border:1px solid currentColor;border-radius:999px;font-size:.62em;font-weight:700;letter-spacing:.08em;vertical-align:middle;opacity:.75}
+
+/* Font Arab tingkat tinggi (2026-12-31): nama kaligrafi Aref Ruqaa, judul Amiri, isi Vazirmatn */
+html[lang="ar"] body{font-family:"Vazirmatn","IBM Plex Sans Arabic","Manrope",sans-serif}
+html[lang="ar"] h1,html[lang="ar"] h2,html[lang="ar"] h3{font-family:"Amiri",serif;font-weight:700;line-height:1.4}
+html[lang="ar"] .serif-it{font-family:"Amiri",serif;font-style:normal}
+html[lang="ar"] .kicker,html[lang="ar"] .result-count,html[lang="ar"] .chips-label,html[lang="ar"] .row .fd,html[lang="ar"] .award .rank{font-family:"Vazirmatn","IBM Plex Sans Arabic",sans-serif}
+.callig-name{font-family:"Aref Ruqaa","Amiri",serif;font-weight:700;font-size:1.5em;line-height:1.25}
 </style>
 <script>if(location.hostname==="abdullohdullz1.github.io"&&window.top!==window.self){try{window.top.location=window.self.location.href;}catch(e){document.documentElement.style.display="none";}}</script></head>
 <body>
@@ -483,8 +490,8 @@ footer .fsub{color:#b9b4a4;font-size:15px;line-height:1.7;max-width:560px;margin
     <p class="motto" data-i18n-html="footer_motto">Keep learning, <span class="serif-it">keep exploring.</span></p>
     <p class="fsub" data-i18n="footer_sub">This archive grows as new courses, ijazah and competitions are completed. The main portfolio tells the wider story.</p>
     <div class="contact-row">
-      <a href="mailto:abdullohdullz1@gmail.com">Email</a>
-      <a href="https://www.instagram.com/sr.tatsujin/" target="_blank" rel="noopener">Instagram</a>
+      <a href="#" data-contact="bWFpbHRvOmFiZHVsbG9oZHVsbHoxQGdtYWlsLmNvbQ==">Email</a>
+      <a href="#" data-contact="aHR0cHM6Ly93d3cuaW5zdGFncmFtLmNvbS9zci50YXRzdWppbi8=" target="_blank" rel="noopener">Instagram</a>
     </div>
     <div class="foot-meta">
       <span data-i18n="footer_meta">5,214 certificates, ijazah &amp; learning credentials · Selected certificates 2019–2026</span>
@@ -988,6 +995,23 @@ if(panelMq.addEventListener)panelMq.addEventListener("change",function(){
 applyLang(lang);
 countUp();
 requestAnimationFrame(function(){goShelf(0,true);});
+</script>
+<script data-goatcounter="https://abdulloh.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script><script>document.querySelectorAll("[data-contact]").forEach(function(a){try{a.href=atob(a.dataset.contact);}catch(e){}});</script>
+<script>
+/* Nama mode Arab memakai kaligrafi Aref Ruqaa */
+(function(){"use strict";
+var NAME='\u0639\u0628\u062f \u0627\u0644\u0644\u0647';
+function wrap(){
+  if(document.documentElement.lang!=="ar") return;
+  document.querySelectorAll("[data-i18n='hero_who'],[data-i18n='footer_kicker'],.hero-who,.footer-kicker").forEach(function(el){
+    if(el.getAttribute("data-callig")==="1") return;
+    if(el.innerHTML.indexOf(NAME)>-1){ el.innerHTML=el.innerHTML.replace(NAME,'<span class="callig-name">'+NAME+'</span>'); el.setAttribute("data-callig","1"); }
+  });
+}
+new MutationObserver(function(){wrap();}).observe(document.documentElement,{attributes:true,attributeFilter:["lang"],childList:true,subtree:true});
+if(document.readyState==="loading") document.addEventListener("DOMContentLoaded",wrap); else wrap();
+setTimeout(wrap,300); setTimeout(wrap,1200);
+})();
 </script>
 </body>
 </html>
